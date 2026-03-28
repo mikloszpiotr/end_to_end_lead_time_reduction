@@ -1,0 +1,1001 @@
+order_id,order_date,supplier_id,supplier_name,supplier_tier,supplier_region,incoterms,product_category,destination_hub,supplier_lead_time_d,inbound_processing_d,internal_transit_d,last_mile_d,total_lead_time_d,sla_days,sla_met,peak_season,delayed
+ORD-10000,2023-05-21,SUP-001,AlphaComponents GmbH,1,DE,DAP,Electronics,Berlin,13,1,3,3,20,13,False,False,False
+ORD-10001,2023-10-30,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DAP,Electronics,Warsaw,5,1,4,2,12,6,False,False,False
+ORD-10002,2023-09-16,SUP-002,BetaManufacturing Ltd,1,PL,DDP,Mechanical,Budapest,7,2,2,1,12,9,False,False,False
+ORD-10003,2023-04-23,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DAP,Raw Materials,Vienna,6,0,1,1,8,6,False,False,False
+ORD-10004,2023-06-24,SUP-002,BetaManufacturing Ltd,1,PL,EXW,Raw Materials,Berlin,5,2,2,1,10,9,False,False,False
+ORD-10005,2023-07-14,SUP-001,AlphaComponents GmbH,1,DE,EXW,Electronics,Vienna,16,1,3,1,21,13,False,False,False
+ORD-10006,2023-10-02,SUP-001,AlphaComponents GmbH,1,DE,DAP,Raw Materials,Prague,10,2,1,2,15,13,False,False,False
+ORD-10007,2023-11-18,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DDP,Packaging,Vienna,6,1,2,3,12,8,False,True,False
+ORD-10008,2023-12-05,SUP-001,AlphaComponents GmbH,1,DE,DAP,Electronics,Vienna,14,1,3,1,19,17,False,True,False
+ORD-10009,2023-07-14,SUP-002,BetaManufacturing Ltd,1,PL,DDP,Electronics,Vienna,8,0,1,2,11,9,False,False,False
+ORD-10010,2023-04-18,SUP-003,GammaParts S.A.,2,ES,DDP,Packaging,Warsaw,21,2,2,1,26,20,False,False,False
+ORD-10011,2023-03-25,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DDP,Mechanical,Vienna,3,1,2,2,8,6,False,False,False
+ORD-10012,2023-04-28,SUP-003,GammaParts S.A.,2,ES,FCA,Electronics,Vienna,20,0,3,2,25,20,False,False,True
+ORD-10013,2023-04-19,SUP-003,GammaParts S.A.,2,ES,EXW,Electronics,Budapest,22,2,2,1,27,20,False,False,True
+ORD-10014,2023-07-22,SUP-002,BetaManufacturing Ltd,1,PL,DDP,Raw Materials,Prague,9,2,2,1,14,9,False,False,True
+ORD-10015,2023-05-07,SUP-003,GammaParts S.A.,2,ES,EXW,Mechanical,Budapest,23,1,3,2,29,20,False,False,False
+ORD-10016,2023-10-26,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DDP,Raw Materials,Berlin,4,1,3,2,10,6,False,False,False
+ORD-10017,2023-02-16,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DDP,Raw Materials,Warsaw,8,2,6,1,17,6,False,False,False
+ORD-10018,2023-11-02,SUP-002,BetaManufacturing Ltd,1,PL,FCA,Raw Materials,Prague,9,1,1,2,13,11,False,True,False
+ORD-10019,2023-10-11,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DAP,Packaging,Warsaw,7,2,2,0,11,6,False,False,False
+ORD-10020,2023-11-25,SUP-005,EpsilonTech Sp. z o.o.,1,PL,FCA,Packaging,Vienna,6,2,2,1,11,8,False,True,False
+ORD-10021,2023-01-02,SUP-002,BetaManufacturing Ltd,1,PL,DDP,Raw Materials,Vienna,17,2,2,2,23,11,False,True,True
+ORD-10022,2023-11-17,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DDP,Electronics,Budapest,7,2,2,1,12,8,False,True,False
+ORD-10023,2023-03-24,SUP-002,BetaManufacturing Ltd,1,PL,DAP,Packaging,Budapest,7,0,3,2,12,9,False,False,False
+ORD-10024,2023-09-08,SUP-005,EpsilonTech Sp. z o.o.,1,PL,EXW,Packaging,Vienna,6,1,1,1,9,6,False,False,False
+ORD-10025,2023-05-04,SUP-002,BetaManufacturing Ltd,1,PL,DAP,Electronics,Warsaw,7,1,2,2,12,9,False,False,False
+ORD-10026,2023-09-30,SUP-004,DeltaSupply Co.,2,CN,FCA,Electronics,Berlin,57,2,2,0,61,40,False,False,True
+ORD-10027,2023-05-16,SUP-005,EpsilonTech Sp. z o.o.,1,PL,FCA,Mechanical,Budapest,4,1,3,1,9,6,False,False,False
+ORD-10028,2023-12-20,SUP-002,BetaManufacturing Ltd,1,PL,FCA,Consumables,Vienna,8,2,3,1,14,11,False,True,False
+ORD-10029,2023-09-22,SUP-003,GammaParts S.A.,2,ES,DDP,Raw Materials,Berlin,15,1,3,1,20,20,True,False,False
+ORD-10030,2023-01-11,SUP-001,AlphaComponents GmbH,1,DE,DDP,Packaging,Berlin,17,1,2,2,22,17,False,True,False
+ORD-10031,2023-12-29,SUP-001,AlphaComponents GmbH,1,DE,DAP,Electronics,Berlin,12,3,4,2,21,17,False,True,False
+ORD-10032,2023-02-06,SUP-001,AlphaComponents GmbH,1,DE,FCA,Packaging,Vienna,9,2,2,2,15,13,False,False,False
+ORD-10033,2023-03-09,SUP-002,BetaManufacturing Ltd,1,PL,FCA,Consumables,Budapest,11,2,3,1,17,9,False,False,False
+ORD-10034,2023-07-28,SUP-002,BetaManufacturing Ltd,1,PL,FCA,Raw Materials,Warsaw,9,1,3,1,14,9,False,False,False
+ORD-10035,2023-07-30,SUP-003,GammaParts S.A.,2,ES,DAP,Raw Materials,Warsaw,20,1,2,1,24,20,False,False,False
+ORD-10036,2023-06-23,SUP-001,AlphaComponents GmbH,1,DE,DDP,Raw Materials,Warsaw,10,2,4,2,18,13,False,False,False
+ORD-10037,2023-10-02,SUP-002,BetaManufacturing Ltd,1,PL,DDP,Mechanical,Prague,10,4,2,1,17,9,False,False,False
+ORD-10038,2023-05-08,SUP-003,GammaParts S.A.,2,ES,FCA,Raw Materials,Warsaw,14,2,3,2,21,20,False,False,True
+ORD-10039,2023-01-26,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DAP,Electronics,Budapest,7,2,2,2,13,8,False,True,False
+ORD-10040,2023-03-27,SUP-001,AlphaComponents GmbH,1,DE,DDP,Mechanical,Prague,12,1,4,2,19,13,False,False,False
+ORD-10041,2023-03-26,SUP-004,DeltaSupply Co.,2,CN,EXW,Electronics,Prague,24,2,2,2,30,40,True,False,False
+ORD-10042,2023-08-05,SUP-004,DeltaSupply Co.,2,CN,FCA,Packaging,Budapest,45,1,3,2,51,40,False,False,False
+ORD-10043,2023-06-01,SUP-002,BetaManufacturing Ltd,1,PL,DAP,Mechanical,Warsaw,9,3,2,1,15,9,False,False,False
+ORD-10044,2023-01-26,SUP-003,GammaParts S.A.,2,ES,DDP,Electronics,Budapest,18,1,2,2,23,25,True,True,False
+ORD-10045,2023-02-11,SUP-001,AlphaComponents GmbH,1,DE,DAP,Consumables,Warsaw,12,2,3,3,20,13,False,False,False
+ORD-10046,2023-03-03,SUP-002,BetaManufacturing Ltd,1,PL,DDP,Raw Materials,Budapest,7,4,2,2,15,9,False,False,True
+ORD-10047,2023-01-21,SUP-005,EpsilonTech Sp. z o.o.,1,PL,EXW,Consumables,Prague,7,1,2,2,12,8,False,True,False
+ORD-10048,2023-12-09,SUP-003,GammaParts S.A.,2,ES,EXW,Mechanical,Berlin,20,2,4,1,27,25,False,True,False
+ORD-10049,2023-12-10,SUP-004,DeltaSupply Co.,2,CN,EXW,Mechanical,Prague,35,1,3,2,41,50,True,True,False
+ORD-10050,2023-08-23,SUP-001,AlphaComponents GmbH,1,DE,DAP,Electronics,Budapest,13,3,3,1,20,13,False,False,False
+ORD-10051,2023-04-20,SUP-001,AlphaComponents GmbH,1,DE,EXW,Consumables,Berlin,15,2,3,2,22,13,False,False,False
+ORD-10052,2023-07-09,SUP-001,AlphaComponents GmbH,1,DE,EXW,Mechanical,Prague,9,3,3,1,16,13,False,False,False
+ORD-10053,2023-01-05,SUP-005,EpsilonTech Sp. z o.o.,1,PL,EXW,Consumables,Budapest,7,2,3,2,14,8,False,True,False
+ORD-10054,2023-05-16,SUP-001,AlphaComponents GmbH,1,DE,DDP,Mechanical,Warsaw,16,2,4,2,24,13,False,False,False
+ORD-10055,2023-11-06,SUP-003,GammaParts S.A.,2,ES,DDP,Packaging,Vienna,23,2,1,0,26,25,False,True,False
+ORD-10056,2023-09-08,SUP-003,GammaParts S.A.,2,ES,DAP,Consumables,Warsaw,18,1,2,1,22,20,False,False,False
+ORD-10057,2023-01-23,SUP-004,DeltaSupply Co.,2,CN,EXW,Packaging,Berlin,28,2,2,2,34,50,True,True,False
+ORD-10058,2023-10-10,SUP-002,BetaManufacturing Ltd,1,PL,DAP,Raw Materials,Budapest,6,1,4,2,13,9,False,False,False
+ORD-10059,2023-12-20,SUP-001,AlphaComponents GmbH,1,DE,DAP,Electronics,Budapest,16,0,5,3,24,17,False,True,False
+ORD-10060,2023-10-10,SUP-003,GammaParts S.A.,2,ES,DAP,Consumables,Berlin,24,2,3,2,31,20,False,False,False
+ORD-10061,2023-01-21,SUP-003,GammaParts S.A.,2,ES,DDP,Packaging,Berlin,29,1,2,1,33,25,False,True,True
+ORD-10062,2023-10-14,SUP-001,AlphaComponents GmbH,1,DE,DDP,Packaging,Prague,13,2,1,1,17,13,False,False,False
+ORD-10063,2023-04-01,SUP-002,BetaManufacturing Ltd,1,PL,DDP,Mechanical,Warsaw,9,1,3,2,15,9,False,False,True
+ORD-10064,2023-12-09,SUP-003,GammaParts S.A.,2,ES,EXW,Raw Materials,Berlin,30,3,1,1,35,25,False,True,True
+ORD-10065,2023-07-15,SUP-002,BetaManufacturing Ltd,1,PL,DDP,Electronics,Prague,10,1,3,2,16,9,False,False,False
+ORD-10066,2023-06-29,SUP-002,BetaManufacturing Ltd,1,PL,DDP,Raw Materials,Berlin,6,1,0,1,8,9,True,False,False
+ORD-10067,2023-07-24,SUP-001,AlphaComponents GmbH,1,DE,EXW,Mechanical,Warsaw,11,1,4,0,16,13,False,False,False
+ORD-10068,2023-07-24,SUP-003,GammaParts S.A.,2,ES,EXW,Consumables,Budapest,16,2,4,0,22,20,False,False,False
+ORD-10069,2023-05-14,SUP-001,AlphaComponents GmbH,1,DE,DAP,Electronics,Vienna,15,2,2,2,21,13,False,False,False
+ORD-10070,2023-08-11,SUP-001,AlphaComponents GmbH,1,DE,FCA,Consumables,Vienna,12,1,3,1,17,13,False,False,False
+ORD-10071,2023-03-01,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DDP,Consumables,Budapest,6,2,4,1,13,6,False,False,False
+ORD-10072,2023-12-29,SUP-003,GammaParts S.A.,2,ES,DDP,Electronics,Budapest,32,0,2,2,36,25,False,True,False
+ORD-10073,2023-02-05,SUP-003,GammaParts S.A.,2,ES,EXW,Raw Materials,Vienna,19,1,3,1,24,20,False,False,True
+ORD-10074,2023-09-17,SUP-001,AlphaComponents GmbH,1,DE,EXW,Packaging,Prague,10,1,3,3,17,13,False,False,False
+ORD-10075,2023-10-11,SUP-004,DeltaSupply Co.,2,CN,FCA,Packaging,Prague,38,2,2,2,44,40,False,False,False
+ORD-10076,2023-10-19,SUP-002,BetaManufacturing Ltd,1,PL,DAP,Consumables,Budapest,9,1,1,1,12,9,False,False,False
+ORD-10077,2023-04-18,SUP-003,GammaParts S.A.,2,ES,EXW,Packaging,Budapest,14,2,4,1,21,20,False,False,False
+ORD-10078,2023-08-15,SUP-004,DeltaSupply Co.,2,CN,FCA,Raw Materials,Budapest,31,2,3,2,38,40,True,False,False
+ORD-10079,2023-05-26,SUP-002,BetaManufacturing Ltd,1,PL,EXW,Electronics,Budapest,6,2,2,2,12,9,False,False,False
+ORD-10080,2023-12-11,SUP-001,AlphaComponents GmbH,1,DE,DDP,Mechanical,Berlin,14,1,4,2,21,17,False,True,False
+ORD-10081,2023-05-06,SUP-001,AlphaComponents GmbH,1,DE,DAP,Electronics,Budapest,7,1,4,2,14,13,False,False,True
+ORD-10082,2023-11-19,SUP-004,DeltaSupply Co.,2,CN,FCA,Raw Materials,Prague,49,2,2,1,54,50,False,True,False
+ORD-10083,2023-03-17,SUP-004,DeltaSupply Co.,2,CN,DAP,Mechanical,Warsaw,35,1,3,1,40,40,True,False,False
+ORD-10084,2023-04-01,SUP-004,DeltaSupply Co.,2,CN,FCA,Mechanical,Budapest,29,1,3,2,35,40,True,False,True
+ORD-10085,2023-05-08,SUP-001,AlphaComponents GmbH,1,DE,FCA,Consumables,Warsaw,10,2,3,2,17,13,False,False,False
+ORD-10086,2023-12-08,SUP-002,BetaManufacturing Ltd,1,PL,EXW,Raw Materials,Budapest,12,1,2,2,17,11,False,True,False
+ORD-10087,2023-09-16,SUP-004,DeltaSupply Co.,2,CN,FCA,Consumables,Budapest,17,3,2,1,23,40,True,False,False
+ORD-10088,2023-08-19,SUP-002,BetaManufacturing Ltd,1,PL,EXW,Raw Materials,Berlin,6,1,4,2,13,9,False,False,False
+ORD-10089,2023-11-17,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DAP,Raw Materials,Prague,8,2,1,1,12,8,False,True,False
+ORD-10090,2023-05-20,SUP-003,GammaParts S.A.,2,ES,DAP,Mechanical,Budapest,16,2,3,2,23,20,False,False,False
+ORD-10091,2023-04-29,SUP-002,BetaManufacturing Ltd,1,PL,DDP,Mechanical,Berlin,8,2,5,2,17,9,False,False,False
+ORD-10092,2023-07-28,SUP-001,AlphaComponents GmbH,1,DE,FCA,Raw Materials,Prague,10,3,4,3,20,13,False,False,False
+ORD-10093,2023-08-04,SUP-001,AlphaComponents GmbH,1,DE,DAP,Mechanical,Budapest,11,2,1,2,16,13,False,False,False
+ORD-10094,2023-09-02,SUP-005,EpsilonTech Sp. z o.o.,1,PL,EXW,Raw Materials,Vienna,5,0,4,0,9,6,False,False,False
+ORD-10095,2023-10-03,SUP-004,DeltaSupply Co.,2,CN,DDP,Raw Materials,Budapest,41,2,2,2,47,40,False,False,True
+ORD-10096,2023-05-20,SUP-004,DeltaSupply Co.,2,CN,FCA,Mechanical,Warsaw,23,3,4,1,31,40,True,False,False
+ORD-10097,2023-03-26,SUP-003,GammaParts S.A.,2,ES,DAP,Raw Materials,Berlin,35,3,3,2,43,20,False,False,True
+ORD-10098,2023-10-16,SUP-004,DeltaSupply Co.,2,CN,FCA,Consumables,Warsaw,13,1,2,1,17,40,True,False,False
+ORD-10099,2023-04-04,SUP-002,BetaManufacturing Ltd,1,PL,EXW,Raw Materials,Prague,8,2,4,2,16,9,False,False,False
+ORD-10100,2023-06-17,SUP-002,BetaManufacturing Ltd,1,PL,EXW,Raw Materials,Prague,7,0,1,2,10,9,False,False,False
+ORD-10101,2023-02-11,SUP-004,DeltaSupply Co.,2,CN,DAP,Packaging,Budapest,44,3,2,1,50,40,False,False,False
+ORD-10102,2023-11-29,SUP-003,GammaParts S.A.,2,ES,DAP,Mechanical,Warsaw,23,3,3,3,32,25,False,True,False
+ORD-10103,2023-01-11,SUP-002,BetaManufacturing Ltd,1,PL,DDP,Mechanical,Berlin,10,2,4,2,18,11,False,True,False
+ORD-10104,2023-10-16,SUP-004,DeltaSupply Co.,2,CN,EXW,Electronics,Prague,26,1,3,2,32,40,True,False,True
+ORD-10105,2023-11-07,SUP-003,GammaParts S.A.,2,ES,DDP,Mechanical,Warsaw,18,2,4,0,24,25,True,True,False
+ORD-10106,2023-10-24,SUP-003,GammaParts S.A.,2,ES,FCA,Electronics,Vienna,12,0,2,2,16,20,True,False,False
+ORD-10107,2023-02-08,SUP-004,DeltaSupply Co.,2,CN,DAP,Mechanical,Berlin,48,2,4,1,55,40,False,False,False
+ORD-10108,2023-03-03,SUP-003,GammaParts S.A.,2,ES,DAP,Consumables,Budapest,14,1,2,2,19,20,True,False,True
+ORD-10109,2023-08-08,SUP-003,GammaParts S.A.,2,ES,EXW,Consumables,Warsaw,23,0,2,1,26,20,False,False,False
+ORD-10110,2023-09-08,SUP-001,AlphaComponents GmbH,1,DE,FCA,Raw Materials,Vienna,8,2,3,1,14,13,False,False,False
+ORD-10111,2023-04-01,SUP-002,BetaManufacturing Ltd,1,PL,FCA,Raw Materials,Vienna,12,1,2,1,16,9,False,False,False
+ORD-10112,2023-10-31,SUP-004,DeltaSupply Co.,2,CN,DAP,Raw Materials,Berlin,27,1,1,1,30,40,True,False,False
+ORD-10113,2023-05-05,SUP-003,GammaParts S.A.,2,ES,FCA,Raw Materials,Budapest,26,0,2,2,30,20,False,False,True
+ORD-10114,2023-09-11,SUP-003,GammaParts S.A.,2,ES,FCA,Electronics,Berlin,28,1,2,2,33,20,False,False,True
+ORD-10115,2023-05-13,SUP-002,BetaManufacturing Ltd,1,PL,EXW,Packaging,Budapest,6,1,5,1,13,9,False,False,False
+ORD-10116,2023-09-22,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DDP,Electronics,Warsaw,5,0,3,1,9,6,False,False,False
+ORD-10117,2023-10-12,SUP-004,DeltaSupply Co.,2,CN,FCA,Raw Materials,Prague,45,2,2,1,50,40,False,False,True
+ORD-10118,2023-02-17,SUP-004,DeltaSupply Co.,2,CN,DDP,Electronics,Prague,20,2,2,1,25,40,True,False,False
+ORD-10119,2023-07-08,SUP-003,GammaParts S.A.,2,ES,EXW,Consumables,Budapest,15,1,4,2,22,20,False,False,False
+ORD-10120,2023-06-19,SUP-004,DeltaSupply Co.,2,CN,EXW,Consumables,Prague,34,3,3,1,41,40,False,False,False
+ORD-10121,2023-04-29,SUP-003,GammaParts S.A.,2,ES,EXW,Packaging,Berlin,24,2,1,1,28,20,False,False,False
+ORD-10122,2023-12-20,SUP-001,AlphaComponents GmbH,1,DE,FCA,Consumables,Berlin,12,0,3,3,18,17,False,True,False
+ORD-10123,2023-09-26,SUP-003,GammaParts S.A.,2,ES,DDP,Consumables,Warsaw,11,2,2,1,16,20,True,False,False
+ORD-10124,2023-07-04,SUP-003,GammaParts S.A.,2,ES,DDP,Mechanical,Warsaw,15,1,3,1,20,20,True,False,False
+ORD-10125,2023-01-28,SUP-003,GammaParts S.A.,2,ES,FCA,Electronics,Berlin,23,1,2,1,27,25,False,True,False
+ORD-10126,2023-10-21,SUP-001,AlphaComponents GmbH,1,DE,FCA,Electronics,Prague,10,2,3,1,16,13,False,False,False
+ORD-10127,2023-01-27,SUP-003,GammaParts S.A.,2,ES,DAP,Mechanical,Prague,22,2,1,2,27,25,False,True,False
+ORD-10128,2023-09-09,SUP-001,AlphaComponents GmbH,1,DE,DDP,Raw Materials,Warsaw,10,2,2,0,14,13,False,False,False
+ORD-10129,2023-06-05,SUP-002,BetaManufacturing Ltd,1,PL,DAP,Consumables,Berlin,4,2,3,1,10,9,False,False,False
+ORD-10130,2023-11-07,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DDP,Raw Materials,Budapest,8,0,2,1,11,8,False,True,False
+ORD-10131,2023-08-19,SUP-005,EpsilonTech Sp. z o.o.,1,PL,FCA,Raw Materials,Vienna,5,2,2,1,10,6,False,False,False
+ORD-10132,2023-11-14,SUP-003,GammaParts S.A.,2,ES,DDP,Consumables,Warsaw,27,1,3,1,32,25,False,True,False
+ORD-10133,2023-12-05,SUP-002,BetaManufacturing Ltd,1,PL,DDP,Packaging,Berlin,11,3,0,1,15,11,False,True,False
+ORD-10134,2023-03-22,SUP-005,EpsilonTech Sp. z o.o.,1,PL,FCA,Electronics,Prague,6,1,3,1,11,6,False,False,False
+ORD-10135,2023-04-29,SUP-003,GammaParts S.A.,2,ES,FCA,Electronics,Vienna,18,1,4,2,25,20,False,False,False
+ORD-10136,2023-05-16,SUP-001,AlphaComponents GmbH,1,DE,DDP,Mechanical,Budapest,13,1,2,1,17,13,False,False,False
+ORD-10137,2023-10-06,SUP-004,DeltaSupply Co.,2,CN,EXW,Electronics,Berlin,38,1,3,3,45,40,False,False,False
+ORD-10138,2023-01-31,SUP-002,BetaManufacturing Ltd,1,PL,EXW,Electronics,Vienna,11,1,4,1,17,11,False,True,False
+ORD-10139,2023-08-28,SUP-004,DeltaSupply Co.,2,CN,EXW,Electronics,Prague,17,1,1,1,20,40,True,False,False
+ORD-10140,2023-09-10,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DAP,Consumables,Budapest,6,3,3,1,13,6,False,False,False
+ORD-10141,2023-11-06,SUP-004,DeltaSupply Co.,2,CN,DDP,Packaging,Warsaw,51,0,3,2,56,50,False,True,False
+ORD-10142,2023-01-11,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DAP,Consumables,Vienna,5,2,3,2,12,8,False,True,True
+ORD-10143,2023-09-23,SUP-002,BetaManufacturing Ltd,1,PL,DDP,Raw Materials,Vienna,9,2,2,2,15,9,False,False,False
+ORD-10144,2023-11-22,SUP-005,EpsilonTech Sp. z o.o.,1,PL,FCA,Raw Materials,Warsaw,5,1,4,2,12,8,False,True,False
+ORD-10145,2023-06-20,SUP-003,GammaParts S.A.,2,ES,DDP,Raw Materials,Warsaw,16,2,4,1,23,20,False,False,False
+ORD-10146,2023-12-22,SUP-003,GammaParts S.A.,2,ES,DAP,Raw Materials,Prague,20,1,3,2,26,25,False,True,False
+ORD-10147,2023-06-11,SUP-004,DeltaSupply Co.,2,CN,FCA,Electronics,Warsaw,47,2,1,2,52,40,False,False,False
+ORD-10148,2023-12-03,SUP-005,EpsilonTech Sp. z o.o.,1,PL,FCA,Electronics,Prague,5,1,3,2,11,8,False,True,False
+ORD-10149,2023-09-23,SUP-001,AlphaComponents GmbH,1,DE,FCA,Mechanical,Prague,9,0,3,3,15,13,False,False,False
+ORD-10150,2023-05-17,SUP-001,AlphaComponents GmbH,1,DE,FCA,Mechanical,Vienna,11,2,4,2,19,13,False,False,False
+ORD-10151,2023-01-15,SUP-004,DeltaSupply Co.,2,CN,DDP,Electronics,Budapest,47,2,4,2,55,50,False,True,True
+ORD-10152,2023-10-10,SUP-002,BetaManufacturing Ltd,1,PL,DAP,Packaging,Prague,11,1,2,1,15,9,False,False,False
+ORD-10153,2023-08-25,SUP-002,BetaManufacturing Ltd,1,PL,FCA,Electronics,Berlin,10,2,2,1,15,9,False,False,True
+ORD-10154,2023-12-28,SUP-003,GammaParts S.A.,2,ES,FCA,Consumables,Prague,27,1,3,0,31,25,False,True,False
+ORD-10155,2023-10-10,SUP-002,BetaManufacturing Ltd,1,PL,DDP,Raw Materials,Berlin,7,2,4,1,14,9,False,False,False
+ORD-10156,2023-08-01,SUP-001,AlphaComponents GmbH,1,DE,EXW,Packaging,Budapest,7,1,1,1,10,13,True,False,False
+ORD-10157,2023-06-02,SUP-001,AlphaComponents GmbH,1,DE,FCA,Packaging,Budapest,11,0,3,1,15,13,False,False,False
+ORD-10158,2023-10-03,SUP-002,BetaManufacturing Ltd,1,PL,FCA,Raw Materials,Vienna,10,0,1,2,13,9,False,False,False
+ORD-10159,2023-04-07,SUP-004,DeltaSupply Co.,2,CN,FCA,Packaging,Berlin,108,1,5,2,116,40,False,False,True
+ORD-10160,2023-01-23,SUP-002,BetaManufacturing Ltd,1,PL,FCA,Raw Materials,Prague,10,1,3,1,15,11,False,True,False
+ORD-10161,2023-09-11,SUP-004,DeltaSupply Co.,2,CN,EXW,Mechanical,Berlin,29,1,5,1,36,40,True,False,True
+ORD-10162,2023-02-21,SUP-001,AlphaComponents GmbH,1,DE,DAP,Raw Materials,Prague,16,0,0,1,17,13,False,False,False
+ORD-10163,2023-12-02,SUP-002,BetaManufacturing Ltd,1,PL,FCA,Raw Materials,Warsaw,7,2,1,1,11,11,True,True,True
+ORD-10164,2023-11-16,SUP-003,GammaParts S.A.,2,ES,EXW,Packaging,Warsaw,17,3,3,2,25,25,True,True,False
+ORD-10165,2023-06-12,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DAP,Raw Materials,Prague,7,1,2,2,12,6,False,False,False
+ORD-10166,2023-05-01,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DDP,Electronics,Vienna,4,2,2,1,9,6,False,False,False
+ORD-10167,2023-02-20,SUP-001,AlphaComponents GmbH,1,DE,FCA,Raw Materials,Warsaw,14,2,2,2,20,13,False,False,False
+ORD-10168,2023-01-15,SUP-002,BetaManufacturing Ltd,1,PL,EXW,Packaging,Warsaw,7,2,3,1,13,11,False,True,False
+ORD-10169,2023-08-09,SUP-003,GammaParts S.A.,2,ES,FCA,Packaging,Budapest,19,0,3,1,23,20,False,False,False
+ORD-10170,2023-03-29,SUP-005,EpsilonTech Sp. z o.o.,1,PL,FCA,Mechanical,Budapest,5,2,2,1,10,6,False,False,False
+ORD-10171,2023-09-12,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DDP,Mechanical,Berlin,3,2,1,3,9,6,False,False,False
+ORD-10172,2023-08-24,SUP-004,DeltaSupply Co.,2,CN,FCA,Packaging,Warsaw,16,3,3,1,23,40,True,False,False
+ORD-10173,2023-03-22,SUP-003,GammaParts S.A.,2,ES,EXW,Consumables,Vienna,15,2,2,2,21,20,False,False,False
+ORD-10174,2023-08-22,SUP-004,DeltaSupply Co.,2,CN,FCA,Packaging,Berlin,42,2,5,2,51,40,False,False,True
+ORD-10175,2023-05-02,SUP-004,DeltaSupply Co.,2,CN,EXW,Electronics,Vienna,29,1,1,2,33,40,True,False,False
+ORD-10176,2023-12-04,SUP-003,GammaParts S.A.,2,ES,DAP,Electronics,Warsaw,15,2,5,2,24,25,True,True,False
+ORD-10177,2023-05-27,SUP-005,EpsilonTech Sp. z o.o.,1,PL,EXW,Raw Materials,Berlin,5,2,4,3,14,6,False,False,False
+ORD-10178,2023-11-14,SUP-002,BetaManufacturing Ltd,1,PL,DAP,Mechanical,Berlin,7,2,2,2,13,11,False,True,False
+ORD-10179,2023-08-14,SUP-001,AlphaComponents GmbH,1,DE,DDP,Packaging,Vienna,13,0,2,2,17,13,False,False,False
+ORD-10180,2023-06-17,SUP-001,AlphaComponents GmbH,1,DE,DDP,Packaging,Berlin,7,2,1,1,11,13,True,False,False
+ORD-10181,2023-07-07,SUP-002,BetaManufacturing Ltd,1,PL,DDP,Consumables,Vienna,10,1,3,0,14,9,False,False,False
+ORD-10182,2023-06-01,SUP-003,GammaParts S.A.,2,ES,DAP,Raw Materials,Vienna,27,1,3,2,33,20,False,False,False
+ORD-10183,2023-03-14,SUP-004,DeltaSupply Co.,2,CN,FCA,Electronics,Berlin,40,0,5,1,46,40,False,False,True
+ORD-10184,2023-02-16,SUP-005,EpsilonTech Sp. z o.o.,1,PL,EXW,Packaging,Warsaw,7,1,2,3,13,6,False,False,False
+ORD-10185,2023-08-21,SUP-005,EpsilonTech Sp. z o.o.,1,PL,FCA,Electronics,Vienna,5,3,3,1,12,6,False,False,False
+ORD-10186,2023-12-12,SUP-003,GammaParts S.A.,2,ES,EXW,Electronics,Warsaw,25,2,3,0,30,25,False,True,False
+ORD-10187,2023-11-28,SUP-005,EpsilonTech Sp. z o.o.,1,PL,EXW,Mechanical,Prague,6,1,2,2,11,8,False,True,False
+ORD-10188,2023-03-13,SUP-004,DeltaSupply Co.,2,CN,EXW,Electronics,Warsaw,36,0,3,2,41,40,False,False,False
+ORD-10189,2023-02-19,SUP-004,DeltaSupply Co.,2,CN,DDP,Electronics,Budapest,39,2,3,2,46,40,False,False,False
+ORD-10190,2023-07-09,SUP-004,DeltaSupply Co.,2,CN,FCA,Raw Materials,Budapest,34,0,3,2,39,40,True,False,False
+ORD-10191,2023-08-01,SUP-005,EpsilonTech Sp. z o.o.,1,PL,FCA,Mechanical,Prague,6,0,1,2,9,6,False,False,False
+ORD-10192,2023-12-20,SUP-003,GammaParts S.A.,2,ES,FCA,Electronics,Prague,22,2,3,2,29,25,False,True,False
+ORD-10193,2023-02-20,SUP-002,BetaManufacturing Ltd,1,PL,EXW,Packaging,Vienna,9,1,1,2,13,9,False,False,True
+ORD-10194,2023-05-22,SUP-001,AlphaComponents GmbH,1,DE,FCA,Raw Materials,Warsaw,8,3,2,2,15,13,False,False,False
+ORD-10195,2023-11-25,SUP-001,AlphaComponents GmbH,1,DE,DAP,Mechanical,Warsaw,16,0,2,2,20,17,False,True,False
+ORD-10196,2023-03-06,SUP-003,GammaParts S.A.,2,ES,DAP,Mechanical,Berlin,27,2,3,2,34,20,False,False,True
+ORD-10197,2023-10-28,SUP-005,EpsilonTech Sp. z o.o.,1,PL,EXW,Mechanical,Berlin,5,3,5,1,14,6,False,False,False
+ORD-10198,2023-01-02,SUP-002,BetaManufacturing Ltd,1,PL,DDP,Consumables,Berlin,9,3,4,1,17,11,False,True,False
+ORD-10199,2023-03-31,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DDP,Packaging,Warsaw,5,1,1,1,8,6,False,False,False
+ORD-10200,2023-05-02,SUP-001,AlphaComponents GmbH,1,DE,DDP,Packaging,Warsaw,8,1,2,2,13,13,True,False,False
+ORD-10201,2023-03-06,SUP-003,GammaParts S.A.,2,ES,DAP,Electronics,Budapest,24,1,3,1,29,20,False,False,False
+ORD-10202,2023-08-18,SUP-001,AlphaComponents GmbH,1,DE,DAP,Raw Materials,Budapest,11,2,1,2,16,13,False,False,False
+ORD-10203,2023-04-24,SUP-004,DeltaSupply Co.,2,CN,EXW,Consumables,Warsaw,49,2,1,2,54,40,False,False,True
+ORD-10204,2023-02-01,SUP-004,DeltaSupply Co.,2,CN,FCA,Electronics,Prague,32,1,2,2,37,40,True,False,True
+ORD-10205,2023-12-31,SUP-001,AlphaComponents GmbH,1,DE,DAP,Raw Materials,Warsaw,19,1,2,2,24,17,False,True,False
+ORD-10206,2023-03-17,SUP-003,GammaParts S.A.,2,ES,EXW,Consumables,Vienna,15,2,3,0,20,20,True,False,False
+ORD-10207,2023-09-29,SUP-004,DeltaSupply Co.,2,CN,FCA,Consumables,Budapest,48,3,2,1,54,40,False,False,False
+ORD-10208,2023-12-02,SUP-001,AlphaComponents GmbH,1,DE,DDP,Electronics,Budapest,15,2,3,3,23,17,False,True,False
+ORD-10209,2023-04-27,SUP-004,DeltaSupply Co.,2,CN,FCA,Raw Materials,Prague,33,1,1,1,36,40,True,False,False
+ORD-10210,2023-06-10,SUP-004,DeltaSupply Co.,2,CN,EXW,Electronics,Vienna,34,3,2,2,41,40,False,False,False
+ORD-10211,2023-02-04,SUP-002,BetaManufacturing Ltd,1,PL,DAP,Raw Materials,Warsaw,7,2,5,1,15,9,False,False,False
+ORD-10212,2023-07-10,SUP-004,DeltaSupply Co.,2,CN,DAP,Electronics,Budapest,45,2,1,2,50,40,False,False,True
+ORD-10213,2023-10-15,SUP-005,EpsilonTech Sp. z o.o.,1,PL,FCA,Consumables,Warsaw,6,2,3,2,13,6,False,False,False
+ORD-10214,2023-01-27,SUP-003,GammaParts S.A.,2,ES,EXW,Raw Materials,Budapest,37,2,4,2,45,25,False,True,True
+ORD-10215,2023-10-23,SUP-003,GammaParts S.A.,2,ES,FCA,Electronics,Berlin,24,2,2,2,30,20,False,False,False
+ORD-10216,2023-06-29,SUP-002,BetaManufacturing Ltd,1,PL,DAP,Electronics,Vienna,10,1,3,1,15,9,False,False,False
+ORD-10217,2023-04-26,SUP-003,GammaParts S.A.,2,ES,DAP,Consumables,Budapest,18,3,3,0,24,20,False,False,True
+ORD-10218,2023-01-15,SUP-005,EpsilonTech Sp. z o.o.,1,PL,EXW,Packaging,Vienna,7,2,3,1,13,8,False,True,False
+ORD-10219,2023-04-03,SUP-003,GammaParts S.A.,2,ES,FCA,Electronics,Budapest,24,2,3,3,32,20,False,False,True
+ORD-10220,2023-11-21,SUP-001,AlphaComponents GmbH,1,DE,DDP,Mechanical,Warsaw,18,2,3,2,25,17,False,True,True
+ORD-10221,2023-08-21,SUP-004,DeltaSupply Co.,2,CN,EXW,Raw Materials,Vienna,33,1,2,2,38,40,True,False,False
+ORD-10222,2023-11-02,SUP-003,GammaParts S.A.,2,ES,DDP,Consumables,Warsaw,14,2,2,2,20,25,True,True,False
+ORD-10223,2023-01-26,SUP-002,BetaManufacturing Ltd,1,PL,FCA,Consumables,Vienna,10,1,2,0,13,11,False,True,False
+ORD-10224,2023-11-07,SUP-004,DeltaSupply Co.,2,CN,DDP,Raw Materials,Vienna,50,2,1,1,54,50,False,True,False
+ORD-10225,2023-06-26,SUP-005,EpsilonTech Sp. z o.o.,1,PL,FCA,Electronics,Vienna,4,1,3,2,10,6,False,False,False
+ORD-10226,2023-01-24,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DAP,Packaging,Budapest,9,3,2,1,15,8,False,True,False
+ORD-10227,2023-06-04,SUP-001,AlphaComponents GmbH,1,DE,EXW,Mechanical,Berlin,15,2,1,1,19,13,False,False,True
+ORD-10228,2023-03-03,SUP-003,GammaParts S.A.,2,ES,DDP,Packaging,Prague,17,2,2,2,23,20,False,False,False
+ORD-10229,2023-09-30,SUP-002,BetaManufacturing Ltd,1,PL,EXW,Raw Materials,Budapest,5,3,2,2,12,9,False,False,False
+ORD-10230,2023-01-22,SUP-001,AlphaComponents GmbH,1,DE,DAP,Raw Materials,Prague,16,2,3,2,23,17,False,True,False
+ORD-10231,2023-08-08,SUP-003,GammaParts S.A.,2,ES,EXW,Consumables,Prague,20,3,3,2,28,20,False,False,False
+ORD-10232,2023-01-11,SUP-001,AlphaComponents GmbH,1,DE,FCA,Raw Materials,Berlin,14,3,3,1,21,17,False,True,True
+ORD-10233,2023-08-12,SUP-003,GammaParts S.A.,2,ES,FCA,Electronics,Berlin,15,1,3,1,20,20,True,False,True
+ORD-10234,2023-09-26,SUP-005,EpsilonTech Sp. z o.o.,1,PL,EXW,Raw Materials,Vienna,7,1,2,0,10,6,False,False,False
+ORD-10235,2023-03-28,SUP-002,BetaManufacturing Ltd,1,PL,DDP,Packaging,Warsaw,7,0,1,2,10,9,False,False,False
+ORD-10236,2023-11-27,SUP-003,GammaParts S.A.,2,ES,DAP,Packaging,Berlin,36,2,2,1,41,25,False,True,True
+ORD-10237,2023-04-12,SUP-002,BetaManufacturing Ltd,1,PL,DAP,Packaging,Berlin,7,1,5,1,14,9,False,False,False
+ORD-10238,2023-08-26,SUP-002,BetaManufacturing Ltd,1,PL,FCA,Raw Materials,Budapest,9,3,2,2,16,9,False,False,False
+ORD-10239,2023-06-15,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DDP,Consumables,Vienna,5,1,2,1,9,6,False,False,False
+ORD-10240,2023-08-29,SUP-004,DeltaSupply Co.,2,CN,EXW,Electronics,Vienna,36,1,3,2,42,40,False,False,False
+ORD-10241,2023-06-30,SUP-005,EpsilonTech Sp. z o.o.,1,PL,FCA,Electronics,Vienna,5,1,3,1,10,6,False,False,False
+ORD-10242,2023-01-30,SUP-004,DeltaSupply Co.,2,CN,DAP,Electronics,Vienna,59,2,3,2,66,50,False,True,False
+ORD-10243,2023-11-01,SUP-001,AlphaComponents GmbH,1,DE,DAP,Consumables,Prague,13,2,3,2,20,17,False,True,False
+ORD-10244,2023-11-30,SUP-004,DeltaSupply Co.,2,CN,FCA,Consumables,Budapest,42,3,3,3,51,50,False,True,False
+ORD-10245,2023-02-01,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DAP,Mechanical,Vienna,5,2,1,1,9,6,False,False,False
+ORD-10246,2023-01-21,SUP-005,EpsilonTech Sp. z o.o.,1,PL,FCA,Mechanical,Prague,8,2,5,1,16,8,False,True,False
+ORD-10247,2023-11-09,SUP-005,EpsilonTech Sp. z o.o.,1,PL,EXW,Consumables,Vienna,6,2,1,2,11,8,False,True,False
+ORD-10248,2023-06-23,SUP-004,DeltaSupply Co.,2,CN,EXW,Raw Materials,Warsaw,30,2,4,1,37,40,True,False,False
+ORD-10249,2023-02-18,SUP-001,AlphaComponents GmbH,1,DE,EXW,Packaging,Prague,14,2,1,1,18,13,False,False,False
+ORD-10250,2023-03-18,SUP-003,GammaParts S.A.,2,ES,DDP,Consumables,Budapest,10,3,2,3,18,20,True,False,False
+ORD-10251,2023-12-02,SUP-003,GammaParts S.A.,2,ES,DDP,Packaging,Prague,15,1,3,2,21,25,True,True,False
+ORD-10252,2023-06-08,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DDP,Electronics,Vienna,6,0,4,2,12,6,False,False,False
+ORD-10253,2023-11-27,SUP-005,EpsilonTech Sp. z o.o.,1,PL,EXW,Electronics,Budapest,8,1,3,1,13,8,False,True,False
+ORD-10254,2023-06-08,SUP-001,AlphaComponents GmbH,1,DE,EXW,Packaging,Berlin,7,1,2,2,12,13,True,False,False
+ORD-10255,2023-04-26,SUP-004,DeltaSupply Co.,2,CN,DAP,Mechanical,Berlin,27,2,2,1,32,40,True,False,True
+ORD-10256,2023-09-17,SUP-003,GammaParts S.A.,2,ES,DAP,Electronics,Budapest,22,2,1,1,26,20,False,False,True
+ORD-10257,2023-03-09,SUP-003,GammaParts S.A.,2,ES,DDP,Consumables,Berlin,8,2,2,2,14,20,True,False,False
+ORD-10258,2023-03-26,SUP-002,BetaManufacturing Ltd,1,PL,FCA,Consumables,Warsaw,9,0,2,2,13,9,False,False,False
+ORD-10259,2023-08-16,SUP-003,GammaParts S.A.,2,ES,DDP,Mechanical,Prague,21,2,4,1,28,20,False,False,False
+ORD-10260,2023-06-08,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DDP,Mechanical,Prague,10,3,2,1,16,6,False,False,True
+ORD-10261,2023-08-14,SUP-003,GammaParts S.A.,2,ES,FCA,Consumables,Vienna,17,1,3,2,23,20,False,False,False
+ORD-10262,2023-08-03,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DDP,Consumables,Berlin,7,1,2,2,12,6,False,False,True
+ORD-10263,2023-11-25,SUP-003,GammaParts S.A.,2,ES,DAP,Electronics,Vienna,23,2,2,2,29,25,False,True,False
+ORD-10264,2023-05-26,SUP-005,EpsilonTech Sp. z o.o.,1,PL,EXW,Electronics,Berlin,2,4,2,2,10,6,False,False,False
+ORD-10265,2023-03-17,SUP-004,DeltaSupply Co.,2,CN,DDP,Consumables,Warsaw,41,2,2,3,48,40,False,False,True
+ORD-10266,2023-01-14,SUP-004,DeltaSupply Co.,2,CN,EXW,Packaging,Prague,42,2,3,2,49,50,True,True,False
+ORD-10267,2023-02-11,SUP-002,BetaManufacturing Ltd,1,PL,EXW,Raw Materials,Warsaw,8,2,5,1,16,9,False,False,False
+ORD-10268,2023-03-16,SUP-001,AlphaComponents GmbH,1,DE,FCA,Packaging,Vienna,12,2,4,2,20,13,False,False,False
+ORD-10269,2023-08-18,SUP-002,BetaManufacturing Ltd,1,PL,DAP,Raw Materials,Warsaw,9,1,4,1,15,9,False,False,False
+ORD-10270,2023-03-18,SUP-003,GammaParts S.A.,2,ES,FCA,Mechanical,Budapest,19,1,2,2,24,20,False,False,False
+ORD-10271,2023-05-02,SUP-001,AlphaComponents GmbH,1,DE,DDP,Packaging,Warsaw,12,2,4,2,20,13,False,False,False
+ORD-10272,2023-08-23,SUP-004,DeltaSupply Co.,2,CN,DAP,Consumables,Prague,32,2,4,1,39,40,True,False,False
+ORD-10273,2023-05-04,SUP-005,EpsilonTech Sp. z o.o.,1,PL,FCA,Consumables,Vienna,6,2,2,2,12,6,False,False,False
+ORD-10274,2023-06-30,SUP-001,AlphaComponents GmbH,1,DE,DDP,Consumables,Prague,11,2,2,2,17,13,False,False,False
+ORD-10275,2023-07-04,SUP-001,AlphaComponents GmbH,1,DE,DAP,Consumables,Budapest,8,0,4,1,13,13,True,False,False
+ORD-10276,2023-01-23,SUP-004,DeltaSupply Co.,2,CN,EXW,Raw Materials,Vienna,35,0,2,1,38,50,True,True,False
+ORD-10277,2023-02-04,SUP-001,AlphaComponents GmbH,1,DE,EXW,Packaging,Warsaw,16,2,2,3,23,13,False,False,False
+ORD-10278,2023-06-30,SUP-002,BetaManufacturing Ltd,1,PL,FCA,Electronics,Berlin,9,1,0,3,13,9,False,False,False
+ORD-10279,2023-03-11,SUP-004,DeltaSupply Co.,2,CN,DAP,Mechanical,Prague,22,0,4,3,29,40,True,False,False
+ORD-10280,2023-01-23,SUP-003,GammaParts S.A.,2,ES,EXW,Mechanical,Warsaw,40,2,2,2,46,25,False,True,True
+ORD-10281,2023-07-23,SUP-003,GammaParts S.A.,2,ES,FCA,Consumables,Budapest,17,2,1,1,21,20,False,False,True
+ORD-10282,2023-11-28,SUP-003,GammaParts S.A.,2,ES,DAP,Electronics,Vienna,18,1,3,2,24,25,True,True,False
+ORD-10283,2023-03-05,SUP-003,GammaParts S.A.,2,ES,FCA,Packaging,Prague,31,0,2,0,33,20,False,False,True
+ORD-10284,2023-06-23,SUP-004,DeltaSupply Co.,2,CN,FCA,Raw Materials,Prague,49,1,3,1,54,40,False,False,True
+ORD-10285,2023-05-17,SUP-003,GammaParts S.A.,2,ES,DAP,Consumables,Prague,21,2,4,1,28,20,False,False,True
+ORD-10286,2023-04-03,SUP-004,DeltaSupply Co.,2,CN,DAP,Consumables,Vienna,29,2,3,2,36,40,True,False,False
+ORD-10287,2023-12-05,SUP-001,AlphaComponents GmbH,1,DE,FCA,Packaging,Prague,18,2,2,2,24,17,False,True,False
+ORD-10288,2023-06-29,SUP-002,BetaManufacturing Ltd,1,PL,FCA,Raw Materials,Vienna,8,0,4,1,13,9,False,False,False
+ORD-10289,2023-02-08,SUP-003,GammaParts S.A.,2,ES,EXW,Electronics,Prague,16,2,3,1,22,20,False,False,False
+ORD-10290,2023-01-16,SUP-005,EpsilonTech Sp. z o.o.,1,PL,FCA,Mechanical,Budapest,8,1,4,1,14,8,False,True,False
+ORD-10291,2023-02-04,SUP-001,AlphaComponents GmbH,1,DE,EXW,Mechanical,Vienna,12,1,5,1,19,13,False,False,False
+ORD-10292,2023-01-17,SUP-004,DeltaSupply Co.,2,CN,EXW,Consumables,Prague,48,1,2,2,53,50,False,True,False
+ORD-10293,2023-02-09,SUP-003,GammaParts S.A.,2,ES,EXW,Raw Materials,Budapest,23,3,1,2,29,20,False,False,False
+ORD-10294,2023-11-29,SUP-004,DeltaSupply Co.,2,CN,DAP,Packaging,Warsaw,56,0,3,1,60,50,False,True,False
+ORD-10295,2023-09-23,SUP-002,BetaManufacturing Ltd,1,PL,DAP,Raw Materials,Budapest,8,1,1,0,10,9,False,False,False
+ORD-10296,2023-12-27,SUP-003,GammaParts S.A.,2,ES,EXW,Packaging,Budapest,26,2,3,1,32,25,False,True,False
+ORD-10297,2023-03-04,SUP-004,DeltaSupply Co.,2,CN,FCA,Mechanical,Warsaw,20,2,1,1,24,40,True,False,False
+ORD-10298,2023-02-14,SUP-002,BetaManufacturing Ltd,1,PL,EXW,Raw Materials,Vienna,6,1,2,2,11,9,False,False,False
+ORD-10299,2023-10-05,SUP-001,AlphaComponents GmbH,1,DE,DDP,Consumables,Vienna,10,2,4,2,18,13,False,False,False
+ORD-10300,2023-09-18,SUP-002,BetaManufacturing Ltd,1,PL,DDP,Packaging,Berlin,8,3,1,1,13,9,False,False,False
+ORD-10301,2023-01-14,SUP-002,BetaManufacturing Ltd,1,PL,EXW,Raw Materials,Budapest,11,3,2,3,19,11,False,True,False
+ORD-10302,2023-03-08,SUP-004,DeltaSupply Co.,2,CN,DAP,Consumables,Warsaw,35,1,2,2,40,40,True,False,False
+ORD-10303,2023-09-03,SUP-003,GammaParts S.A.,2,ES,DAP,Raw Materials,Prague,13,2,4,1,20,20,True,False,False
+ORD-10304,2023-11-25,SUP-002,BetaManufacturing Ltd,1,PL,EXW,Packaging,Prague,12,1,2,1,16,11,False,True,False
+ORD-10305,2023-11-24,SUP-002,BetaManufacturing Ltd,1,PL,FCA,Consumables,Berlin,10,2,3,2,17,11,False,True,False
+ORD-10306,2023-03-05,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DDP,Electronics,Vienna,4,2,2,2,10,6,False,False,False
+ORD-10307,2023-12-30,SUP-002,BetaManufacturing Ltd,1,PL,EXW,Packaging,Budapest,11,2,1,1,15,11,False,True,False
+ORD-10308,2023-04-11,SUP-001,AlphaComponents GmbH,1,DE,EXW,Packaging,Budapest,9,1,3,2,15,13,False,False,False
+ORD-10309,2023-11-11,SUP-002,BetaManufacturing Ltd,1,PL,DDP,Packaging,Budapest,8,0,5,1,14,11,False,True,False
+ORD-10310,2023-03-20,SUP-005,EpsilonTech Sp. z o.o.,1,PL,EXW,Consumables,Budapest,7,2,3,1,13,6,False,False,False
+ORD-10311,2023-01-15,SUP-005,EpsilonTech Sp. z o.o.,1,PL,EXW,Electronics,Budapest,6,2,2,2,12,8,False,True,False
+ORD-10312,2023-08-02,SUP-002,BetaManufacturing Ltd,1,PL,FCA,Consumables,Warsaw,9,2,2,1,14,9,False,False,False
+ORD-10313,2023-11-25,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DDP,Packaging,Prague,7,1,3,1,12,8,False,True,True
+ORD-10314,2023-08-21,SUP-004,DeltaSupply Co.,2,CN,DDP,Packaging,Warsaw,44,2,2,2,50,40,False,False,False
+ORD-10315,2023-09-05,SUP-004,DeltaSupply Co.,2,CN,DDP,Raw Materials,Vienna,47,2,3,1,53,40,False,False,False
+ORD-10316,2023-06-26,SUP-003,GammaParts S.A.,2,ES,EXW,Packaging,Berlin,16,1,3,2,22,20,False,False,True
+ORD-10317,2023-02-24,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DAP,Consumables,Prague,3,1,0,2,6,6,True,False,False
+ORD-10318,2023-05-07,SUP-003,GammaParts S.A.,2,ES,EXW,Raw Materials,Warsaw,19,1,3,1,24,20,False,False,False
+ORD-10319,2023-08-03,SUP-004,DeltaSupply Co.,2,CN,EXW,Consumables,Berlin,26,2,2,1,31,40,True,False,False
+ORD-10320,2023-04-08,SUP-005,EpsilonTech Sp. z o.o.,1,PL,FCA,Packaging,Prague,5,1,2,1,9,6,False,False,False
+ORD-10321,2023-09-12,SUP-004,DeltaSupply Co.,2,CN,FCA,Packaging,Prague,37,1,3,1,42,40,False,False,False
+ORD-10322,2023-10-26,SUP-002,BetaManufacturing Ltd,1,PL,EXW,Mechanical,Warsaw,4,2,3,3,12,9,False,False,False
+ORD-10323,2023-12-01,SUP-004,DeltaSupply Co.,2,CN,DAP,Consumables,Vienna,34,1,2,2,39,50,True,True,False
+ORD-10324,2023-03-10,SUP-001,AlphaComponents GmbH,1,DE,FCA,Raw Materials,Vienna,10,1,4,1,16,13,False,False,False
+ORD-10325,2023-07-25,SUP-003,GammaParts S.A.,2,ES,DDP,Electronics,Budapest,21,2,2,1,26,20,False,False,False
+ORD-10326,2023-05-28,SUP-003,GammaParts S.A.,2,ES,FCA,Consumables,Budapest,16,1,3,1,21,20,False,False,False
+ORD-10327,2023-11-16,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DDP,Packaging,Warsaw,7,1,2,1,11,8,False,True,False
+ORD-10328,2023-07-11,SUP-001,AlphaComponents GmbH,1,DE,EXW,Raw Materials,Vienna,6,3,1,1,11,13,True,False,False
+ORD-10329,2023-11-05,SUP-002,BetaManufacturing Ltd,1,PL,DAP,Mechanical,Budapest,12,1,0,1,14,11,False,True,False
+ORD-10330,2023-03-12,SUP-001,AlphaComponents GmbH,1,DE,FCA,Electronics,Prague,9,0,3,2,14,13,False,False,False
+ORD-10331,2023-09-21,SUP-002,BetaManufacturing Ltd,1,PL,EXW,Consumables,Budapest,10,1,1,1,13,9,False,False,False
+ORD-10332,2023-11-12,SUP-002,BetaManufacturing Ltd,1,PL,EXW,Raw Materials,Vienna,9,2,4,2,17,11,False,True,False
+ORD-10333,2023-09-30,SUP-005,EpsilonTech Sp. z o.o.,1,PL,EXW,Consumables,Budapest,6,2,2,2,12,6,False,False,False
+ORD-10334,2023-07-08,SUP-004,DeltaSupply Co.,2,CN,FCA,Electronics,Warsaw,24,2,3,3,32,40,True,False,False
+ORD-10335,2023-12-19,SUP-005,EpsilonTech Sp. z o.o.,1,PL,FCA,Packaging,Budapest,7,2,3,1,13,8,False,True,False
+ORD-10336,2023-10-23,SUP-003,GammaParts S.A.,2,ES,FCA,Consumables,Warsaw,14,3,2,1,20,20,True,False,False
+ORD-10337,2023-11-19,SUP-002,BetaManufacturing Ltd,1,PL,DDP,Consumables,Prague,11,2,2,1,16,11,False,True,False
+ORD-10338,2023-10-21,SUP-002,BetaManufacturing Ltd,1,PL,DDP,Electronics,Warsaw,12,1,3,1,17,9,False,False,True
+ORD-10339,2023-06-10,SUP-001,AlphaComponents GmbH,1,DE,DDP,Raw Materials,Prague,7,3,2,1,13,13,True,False,False
+ORD-10340,2023-11-10,SUP-004,DeltaSupply Co.,2,CN,DDP,Consumables,Warsaw,69,2,2,2,75,50,False,True,True
+ORD-10341,2023-10-15,SUP-005,EpsilonTech Sp. z o.o.,1,PL,FCA,Mechanical,Prague,8,3,3,2,16,6,False,False,False
+ORD-10342,2023-08-24,SUP-003,GammaParts S.A.,2,ES,EXW,Mechanical,Vienna,16,2,1,0,19,20,True,False,True
+ORD-10343,2023-09-05,SUP-003,GammaParts S.A.,2,ES,EXW,Consumables,Berlin,27,1,2,1,31,20,False,False,False
+ORD-10344,2023-04-26,SUP-005,EpsilonTech Sp. z o.o.,1,PL,EXW,Packaging,Vienna,6,2,3,1,12,6,False,False,False
+ORD-10345,2023-06-12,SUP-002,BetaManufacturing Ltd,1,PL,EXW,Raw Materials,Budapest,7,2,2,3,14,9,False,False,False
+ORD-10346,2023-10-21,SUP-003,GammaParts S.A.,2,ES,FCA,Electronics,Prague,20,2,3,2,27,20,False,False,False
+ORD-10347,2023-05-29,SUP-003,GammaParts S.A.,2,ES,EXW,Mechanical,Warsaw,18,0,3,1,22,20,False,False,False
+ORD-10348,2023-09-03,SUP-004,DeltaSupply Co.,2,CN,EXW,Packaging,Budapest,30,2,4,2,38,40,True,False,False
+ORD-10349,2023-03-12,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DDP,Packaging,Budapest,6,3,3,3,15,6,False,False,False
+ORD-10350,2023-12-09,SUP-002,BetaManufacturing Ltd,1,PL,DDP,Electronics,Berlin,14,0,3,2,19,11,False,True,True
+ORD-10351,2023-07-31,SUP-001,AlphaComponents GmbH,1,DE,DAP,Electronics,Prague,10,2,2,1,15,13,False,False,False
+ORD-10352,2023-10-09,SUP-002,BetaManufacturing Ltd,1,PL,FCA,Electronics,Berlin,24,1,2,1,28,9,False,False,True
+ORD-10353,2023-11-30,SUP-004,DeltaSupply Co.,2,CN,EXW,Raw Materials,Vienna,38,2,4,2,46,50,True,True,False
+ORD-10354,2023-02-15,SUP-003,GammaParts S.A.,2,ES,DAP,Electronics,Berlin,12,2,4,1,19,20,True,False,False
+ORD-10355,2023-04-01,SUP-002,BetaManufacturing Ltd,1,PL,FCA,Raw Materials,Warsaw,11,2,1,1,15,9,False,False,True
+ORD-10356,2023-05-29,SUP-004,DeltaSupply Co.,2,CN,EXW,Mechanical,Warsaw,60,1,4,1,66,40,False,False,True
+ORD-10357,2023-02-24,SUP-005,EpsilonTech Sp. z o.o.,1,PL,EXW,Consumables,Vienna,6,2,1,0,9,6,False,False,False
+ORD-10358,2023-09-26,SUP-004,DeltaSupply Co.,2,CN,FCA,Consumables,Berlin,21,3,2,3,29,40,True,False,False
+ORD-10359,2023-02-27,SUP-003,GammaParts S.A.,2,ES,EXW,Mechanical,Prague,15,2,4,3,24,20,False,False,False
+ORD-10360,2023-06-22,SUP-002,BetaManufacturing Ltd,1,PL,DDP,Electronics,Budapest,12,2,4,2,20,9,False,False,False
+ORD-10361,2023-11-24,SUP-002,BetaManufacturing Ltd,1,PL,EXW,Consumables,Prague,13,1,4,1,19,11,False,True,True
+ORD-10362,2023-12-09,SUP-001,AlphaComponents GmbH,1,DE,FCA,Raw Materials,Berlin,17,2,0,2,21,17,False,True,False
+ORD-10363,2023-01-04,SUP-003,GammaParts S.A.,2,ES,FCA,Mechanical,Berlin,20,1,2,1,24,25,True,True,False
+ORD-10364,2023-06-04,SUP-003,GammaParts S.A.,2,ES,DAP,Packaging,Budapest,20,0,3,2,25,20,False,False,False
+ORD-10365,2023-12-21,SUP-003,GammaParts S.A.,2,ES,FCA,Packaging,Warsaw,30,1,2,2,35,25,False,True,False
+ORD-10366,2023-07-27,SUP-003,GammaParts S.A.,2,ES,DAP,Mechanical,Vienna,23,1,4,0,28,20,False,False,False
+ORD-10367,2023-11-11,SUP-003,GammaParts S.A.,2,ES,FCA,Packaging,Berlin,16,2,1,1,20,25,True,True,False
+ORD-10368,2023-11-07,SUP-002,BetaManufacturing Ltd,1,PL,FCA,Raw Materials,Budapest,8,2,1,2,13,11,False,True,False
+ORD-10369,2023-05-07,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DAP,Mechanical,Budapest,7,1,2,2,12,6,False,False,False
+ORD-10370,2023-09-28,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DAP,Raw Materials,Warsaw,5,3,1,1,10,6,False,False,False
+ORD-10371,2023-09-16,SUP-001,AlphaComponents GmbH,1,DE,DDP,Consumables,Budapest,12,1,0,1,14,13,False,False,False
+ORD-10372,2023-09-24,SUP-002,BetaManufacturing Ltd,1,PL,FCA,Packaging,Berlin,9,2,3,1,15,9,False,False,False
+ORD-10373,2023-08-17,SUP-001,AlphaComponents GmbH,1,DE,DDP,Consumables,Prague,13,1,3,2,19,13,False,False,False
+ORD-10374,2023-08-22,SUP-005,EpsilonTech Sp. z o.o.,1,PL,FCA,Raw Materials,Budapest,4,1,3,1,9,6,False,False,False
+ORD-10375,2023-07-22,SUP-003,GammaParts S.A.,2,ES,DDP,Electronics,Warsaw,14,1,2,3,20,20,True,False,False
+ORD-10376,2023-01-24,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DAP,Electronics,Warsaw,6,1,3,1,11,8,False,True,False
+ORD-10377,2023-01-17,SUP-001,AlphaComponents GmbH,1,DE,DDP,Raw Materials,Berlin,9,1,3,2,15,17,True,True,False
+ORD-10378,2023-07-15,SUP-004,DeltaSupply Co.,2,CN,FCA,Packaging,Prague,41,2,2,1,46,40,False,False,False
+ORD-10379,2023-03-10,SUP-001,AlphaComponents GmbH,1,DE,DAP,Consumables,Vienna,14,1,1,2,18,13,False,False,False
+ORD-10380,2023-07-21,SUP-002,BetaManufacturing Ltd,1,PL,DAP,Consumables,Berlin,5,3,3,2,13,9,False,False,False
+ORD-10381,2023-08-26,SUP-001,AlphaComponents GmbH,1,DE,FCA,Packaging,Budapest,9,1,2,1,13,13,True,False,False
+ORD-10382,2023-04-28,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DDP,Raw Materials,Vienna,6,1,4,3,14,6,False,False,False
+ORD-10383,2023-02-27,SUP-003,GammaParts S.A.,2,ES,DAP,Mechanical,Prague,16,2,3,3,24,20,False,False,False
+ORD-10384,2023-02-04,SUP-002,BetaManufacturing Ltd,1,PL,FCA,Mechanical,Warsaw,7,1,1,1,10,9,False,False,False
+ORD-10385,2023-05-06,SUP-005,EpsilonTech Sp. z o.o.,1,PL,FCA,Electronics,Prague,5,3,4,1,13,6,False,False,False
+ORD-10386,2023-04-22,SUP-002,BetaManufacturing Ltd,1,PL,DDP,Consumables,Warsaw,6,2,4,2,14,9,False,False,False
+ORD-10387,2023-04-30,SUP-005,EpsilonTech Sp. z o.o.,1,PL,EXW,Packaging,Budapest,5,1,2,2,10,6,False,False,False
+ORD-10388,2023-12-11,SUP-005,EpsilonTech Sp. z o.o.,1,PL,EXW,Consumables,Berlin,6,1,4,1,12,8,False,True,False
+ORD-10389,2023-04-24,SUP-002,BetaManufacturing Ltd,1,PL,DAP,Consumables,Vienna,5,2,2,2,11,9,False,False,False
+ORD-10390,2023-03-31,SUP-005,EpsilonTech Sp. z o.o.,1,PL,FCA,Consumables,Prague,6,1,2,1,10,6,False,False,False
+ORD-10391,2023-11-26,SUP-001,AlphaComponents GmbH,1,DE,EXW,Packaging,Budapest,15,2,2,1,20,17,False,True,False
+ORD-10392,2023-03-18,SUP-004,DeltaSupply Co.,2,CN,FCA,Raw Materials,Berlin,44,2,4,1,51,40,False,False,False
+ORD-10393,2023-06-03,SUP-002,BetaManufacturing Ltd,1,PL,FCA,Mechanical,Berlin,4,2,3,2,11,9,False,False,False
+ORD-10394,2023-07-31,SUP-001,AlphaComponents GmbH,1,DE,DDP,Consumables,Budapest,17,2,3,2,24,13,False,False,True
+ORD-10395,2023-05-11,SUP-004,DeltaSupply Co.,2,CN,FCA,Mechanical,Warsaw,39,1,2,2,44,40,False,False,False
+ORD-10396,2023-10-02,SUP-003,GammaParts S.A.,2,ES,DAP,Electronics,Berlin,16,1,2,2,21,20,False,False,False
+ORD-10397,2023-12-11,SUP-003,GammaParts S.A.,2,ES,DAP,Raw Materials,Warsaw,31,1,3,2,37,25,False,True,False
+ORD-10398,2023-12-10,SUP-002,BetaManufacturing Ltd,1,PL,DDP,Consumables,Prague,9,2,1,2,14,11,False,True,False
+ORD-10399,2023-01-08,SUP-003,GammaParts S.A.,2,ES,DAP,Packaging,Berlin,21,2,4,3,30,25,False,True,False
+ORD-10400,2023-12-23,SUP-004,DeltaSupply Co.,2,CN,FCA,Mechanical,Berlin,48,2,3,1,54,50,False,True,False
+ORD-10401,2023-06-14,SUP-002,BetaManufacturing Ltd,1,PL,FCA,Consumables,Prague,8,1,3,2,14,9,False,False,False
+ORD-10402,2023-06-07,SUP-005,EpsilonTech Sp. z o.o.,1,PL,FCA,Packaging,Budapest,4,2,4,1,11,6,False,False,False
+ORD-10403,2023-08-29,SUP-004,DeltaSupply Co.,2,CN,DDP,Electronics,Vienna,25,1,2,2,30,40,True,False,True
+ORD-10404,2023-07-31,SUP-003,GammaParts S.A.,2,ES,DDP,Packaging,Berlin,20,1,2,1,24,20,False,False,False
+ORD-10405,2023-10-11,SUP-001,AlphaComponents GmbH,1,DE,FCA,Packaging,Budapest,16,0,4,3,23,13,False,False,True
+ORD-10406,2023-04-11,SUP-003,GammaParts S.A.,2,ES,DDP,Mechanical,Prague,22,1,3,1,27,20,False,False,False
+ORD-10407,2023-12-02,SUP-004,DeltaSupply Co.,2,CN,EXW,Consumables,Vienna,50,2,4,1,57,50,False,True,True
+ORD-10408,2023-08-24,SUP-004,DeltaSupply Co.,2,CN,DDP,Raw Materials,Vienna,31,2,2,2,37,40,True,False,False
+ORD-10409,2023-09-08,SUP-002,BetaManufacturing Ltd,1,PL,DAP,Consumables,Budapest,10,2,1,2,15,9,False,False,False
+ORD-10410,2023-02-08,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DAP,Electronics,Warsaw,7,0,3,2,12,6,False,False,False
+ORD-10411,2023-11-19,SUP-004,DeltaSupply Co.,2,CN,DAP,Mechanical,Berlin,33,2,3,2,40,50,True,True,False
+ORD-10412,2023-08-22,SUP-002,BetaManufacturing Ltd,1,PL,FCA,Consumables,Budapest,6,2,1,0,9,9,True,False,False
+ORD-10413,2023-01-04,SUP-004,DeltaSupply Co.,2,CN,DAP,Electronics,Prague,44,2,3,1,50,50,True,True,False
+ORD-10414,2023-05-21,SUP-001,AlphaComponents GmbH,1,DE,DAP,Consumables,Vienna,11,1,2,2,16,13,False,False,False
+ORD-10415,2023-04-02,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DDP,Raw Materials,Warsaw,5,2,3,2,12,6,False,False,False
+ORD-10416,2023-11-14,SUP-002,BetaManufacturing Ltd,1,PL,EXW,Mechanical,Vienna,11,1,3,1,16,11,False,True,False
+ORD-10417,2023-07-11,SUP-004,DeltaSupply Co.,2,CN,DDP,Electronics,Prague,47,1,2,1,51,40,False,False,True
+ORD-10418,2023-12-17,SUP-002,BetaManufacturing Ltd,1,PL,DAP,Packaging,Warsaw,9,1,3,0,13,11,False,True,False
+ORD-10419,2023-07-14,SUP-001,AlphaComponents GmbH,1,DE,DAP,Raw Materials,Prague,8,1,3,3,15,13,False,False,False
+ORD-10420,2023-02-12,SUP-001,AlphaComponents GmbH,1,DE,EXW,Mechanical,Prague,11,1,3,2,17,13,False,False,False
+ORD-10421,2023-09-28,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DDP,Electronics,Berlin,4,2,3,2,11,6,False,False,False
+ORD-10422,2023-05-19,SUP-005,EpsilonTech Sp. z o.o.,1,PL,EXW,Raw Materials,Warsaw,6,2,0,2,10,6,False,False,False
+ORD-10423,2023-12-03,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DAP,Consumables,Vienna,6,0,3,2,11,8,False,True,False
+ORD-10424,2023-03-15,SUP-002,BetaManufacturing Ltd,1,PL,DAP,Consumables,Prague,7,2,4,2,15,9,False,False,False
+ORD-10425,2023-10-16,SUP-003,GammaParts S.A.,2,ES,EXW,Mechanical,Prague,25,2,3,0,30,20,False,False,False
+ORD-10426,2023-12-19,SUP-004,DeltaSupply Co.,2,CN,EXW,Mechanical,Budapest,50,1,3,2,56,50,False,True,True
+ORD-10427,2023-08-12,SUP-001,AlphaComponents GmbH,1,DE,EXW,Electronics,Warsaw,16,2,5,2,25,13,False,False,False
+ORD-10428,2023-11-01,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DAP,Consumables,Vienna,7,1,2,0,10,8,False,True,False
+ORD-10429,2023-09-09,SUP-003,GammaParts S.A.,2,ES,FCA,Raw Materials,Budapest,17,0,3,1,21,20,False,False,False
+ORD-10430,2023-12-15,SUP-004,DeltaSupply Co.,2,CN,DAP,Mechanical,Prague,35,1,2,2,40,50,True,True,False
+ORD-10431,2023-05-07,SUP-005,EpsilonTech Sp. z o.o.,1,PL,EXW,Packaging,Warsaw,7,1,3,3,14,6,False,False,False
+ORD-10432,2023-12-31,SUP-002,BetaManufacturing Ltd,1,PL,FCA,Raw Materials,Berlin,10,1,2,1,14,11,False,True,False
+ORD-10433,2023-02-24,SUP-003,GammaParts S.A.,2,ES,FCA,Packaging,Vienna,14,2,3,0,19,20,True,False,False
+ORD-10434,2023-02-22,SUP-003,GammaParts S.A.,2,ES,FCA,Packaging,Berlin,17,2,2,1,22,20,False,False,False
+ORD-10435,2023-10-12,SUP-004,DeltaSupply Co.,2,CN,DAP,Consumables,Warsaw,22,0,3,1,26,40,True,False,False
+ORD-10436,2023-10-11,SUP-001,AlphaComponents GmbH,1,DE,EXW,Packaging,Budapest,14,3,3,1,21,13,False,False,False
+ORD-10437,2023-05-30,SUP-004,DeltaSupply Co.,2,CN,DDP,Electronics,Warsaw,36,1,2,2,41,40,False,False,False
+ORD-10438,2023-03-28,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DDP,Consumables,Berlin,4,0,2,1,7,6,False,False,False
+ORD-10439,2023-05-18,SUP-003,GammaParts S.A.,2,ES,DDP,Packaging,Warsaw,24,1,3,1,29,20,False,False,False
+ORD-10440,2023-08-04,SUP-004,DeltaSupply Co.,2,CN,EXW,Packaging,Warsaw,45,2,4,0,51,40,False,False,False
+ORD-10441,2023-11-17,SUP-003,GammaParts S.A.,2,ES,DDP,Mechanical,Budapest,23,2,3,2,30,25,False,True,False
+ORD-10442,2023-03-11,SUP-004,DeltaSupply Co.,2,CN,EXW,Electronics,Prague,35,1,1,1,38,40,True,False,False
+ORD-10443,2023-06-18,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DDP,Raw Materials,Prague,10,1,1,2,14,6,False,False,False
+ORD-10444,2023-11-05,SUP-003,GammaParts S.A.,2,ES,FCA,Packaging,Berlin,39,3,2,3,47,25,False,True,True
+ORD-10445,2023-07-23,SUP-003,GammaParts S.A.,2,ES,FCA,Mechanical,Vienna,14,2,2,3,21,20,False,False,True
+ORD-10446,2023-06-16,SUP-005,EpsilonTech Sp. z o.o.,1,PL,EXW,Mechanical,Prague,6,2,1,1,10,6,False,False,False
+ORD-10447,2023-04-13,SUP-001,AlphaComponents GmbH,1,DE,DDP,Consumables,Budapest,6,2,4,2,14,13,False,False,False
+ORD-10448,2023-08-25,SUP-005,EpsilonTech Sp. z o.o.,1,PL,FCA,Electronics,Berlin,4,3,2,1,10,6,False,False,False
+ORD-10449,2023-07-29,SUP-003,GammaParts S.A.,2,ES,EXW,Electronics,Berlin,13,1,3,1,18,20,True,False,False
+ORD-10450,2023-12-04,SUP-002,BetaManufacturing Ltd,1,PL,FCA,Packaging,Prague,7,2,2,1,12,11,False,True,False
+ORD-10451,2023-11-03,SUP-001,AlphaComponents GmbH,1,DE,FCA,Raw Materials,Prague,18,1,1,2,22,17,False,True,False
+ORD-10452,2023-07-04,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DAP,Electronics,Budapest,8,1,2,1,12,6,False,False,False
+ORD-10453,2023-12-03,SUP-001,AlphaComponents GmbH,1,DE,DAP,Mechanical,Berlin,15,1,2,2,20,17,False,True,False
+ORD-10454,2023-06-19,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DAP,Raw Materials,Prague,4,1,2,3,10,6,False,False,True
+ORD-10455,2023-05-13,SUP-001,AlphaComponents GmbH,1,DE,DDP,Electronics,Budapest,13,1,3,1,18,13,False,False,False
+ORD-10456,2023-07-20,SUP-004,DeltaSupply Co.,2,CN,DDP,Packaging,Budapest,45,2,2,2,51,40,False,False,False
+ORD-10457,2023-09-05,SUP-003,GammaParts S.A.,2,ES,DAP,Electronics,Prague,10,1,1,2,14,20,True,False,False
+ORD-10458,2023-06-28,SUP-001,AlphaComponents GmbH,1,DE,DDP,Mechanical,Prague,17,3,3,2,25,13,False,False,False
+ORD-10459,2023-06-28,SUP-005,EpsilonTech Sp. z o.o.,1,PL,FCA,Raw Materials,Prague,3,1,2,1,7,6,False,False,False
+ORD-10460,2023-06-03,SUP-003,GammaParts S.A.,2,ES,DAP,Electronics,Warsaw,17,1,1,2,21,20,False,False,False
+ORD-10461,2023-12-13,SUP-003,GammaParts S.A.,2,ES,DDP,Electronics,Berlin,21,2,2,3,28,25,False,True,True
+ORD-10462,2023-06-19,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DDP,Mechanical,Prague,6,2,4,2,14,6,False,False,False
+ORD-10463,2023-04-06,SUP-004,DeltaSupply Co.,2,CN,FCA,Mechanical,Prague,31,0,2,1,34,40,True,False,False
+ORD-10464,2023-04-12,SUP-001,AlphaComponents GmbH,1,DE,FCA,Consumables,Prague,7,2,3,3,15,13,False,False,False
+ORD-10465,2023-04-16,SUP-001,AlphaComponents GmbH,1,DE,DAP,Mechanical,Warsaw,10,2,2,2,16,13,False,False,False
+ORD-10466,2023-07-07,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DAP,Mechanical,Prague,5,1,2,2,10,6,False,False,False
+ORD-10467,2023-09-28,SUP-003,GammaParts S.A.,2,ES,FCA,Raw Materials,Vienna,22,2,2,1,27,20,False,False,True
+ORD-10468,2023-10-28,SUP-005,EpsilonTech Sp. z o.o.,1,PL,FCA,Raw Materials,Vienna,5,3,0,4,12,6,False,False,False
+ORD-10469,2023-12-11,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DAP,Mechanical,Vienna,9,2,2,2,15,8,False,True,False
+ORD-10470,2023-03-02,SUP-002,BetaManufacturing Ltd,1,PL,DDP,Packaging,Warsaw,9,2,3,2,16,9,False,False,False
+ORD-10471,2023-09-19,SUP-003,GammaParts S.A.,2,ES,DDP,Mechanical,Budapest,17,1,2,2,22,20,False,False,False
+ORD-10472,2023-08-05,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DDP,Raw Materials,Budapest,6,0,3,2,11,6,False,False,False
+ORD-10473,2023-09-08,SUP-005,EpsilonTech Sp. z o.o.,1,PL,EXW,Mechanical,Berlin,5,1,4,2,12,6,False,False,False
+ORD-10474,2023-01-28,SUP-004,DeltaSupply Co.,2,CN,FCA,Consumables,Warsaw,40,2,4,1,47,50,True,True,True
+ORD-10475,2023-07-16,SUP-002,BetaManufacturing Ltd,1,PL,FCA,Mechanical,Budapest,16,1,3,2,22,9,False,False,True
+ORD-10476,2023-08-01,SUP-004,DeltaSupply Co.,2,CN,FCA,Raw Materials,Prague,59,2,3,1,65,40,False,False,True
+ORD-10477,2023-10-17,SUP-002,BetaManufacturing Ltd,1,PL,EXW,Electronics,Berlin,9,2,3,2,16,9,False,False,False
+ORD-10478,2023-04-26,SUP-001,AlphaComponents GmbH,1,DE,FCA,Packaging,Berlin,9,2,2,1,14,13,False,False,False
+ORD-10479,2023-10-09,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DAP,Raw Materials,Budapest,3,0,2,1,6,6,True,False,False
+ORD-10480,2023-07-07,SUP-003,GammaParts S.A.,2,ES,FCA,Consumables,Warsaw,18,1,3,2,24,20,False,False,False
+ORD-10481,2023-08-06,SUP-005,EpsilonTech Sp. z o.o.,1,PL,EXW,Mechanical,Berlin,5,1,4,2,12,6,False,False,False
+ORD-10482,2023-05-15,SUP-001,AlphaComponents GmbH,1,DE,FCA,Raw Materials,Warsaw,11,2,2,1,16,13,False,False,False
+ORD-10483,2023-04-18,SUP-001,AlphaComponents GmbH,1,DE,EXW,Mechanical,Budapest,9,1,3,1,14,13,False,False,False
+ORD-10484,2023-03-26,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DDP,Raw Materials,Berlin,5,2,2,2,11,6,False,False,False
+ORD-10485,2023-06-29,SUP-001,AlphaComponents GmbH,1,DE,DDP,Consumables,Budapest,7,1,3,2,13,13,True,False,False
+ORD-10486,2023-05-29,SUP-003,GammaParts S.A.,2,ES,DAP,Packaging,Budapest,10,2,2,2,16,20,True,False,False
+ORD-10487,2023-01-31,SUP-002,BetaManufacturing Ltd,1,PL,DDP,Raw Materials,Berlin,11,2,4,2,19,11,False,True,True
+ORD-10488,2023-12-31,SUP-002,BetaManufacturing Ltd,1,PL,FCA,Mechanical,Berlin,10,1,3,1,15,11,False,True,False
+ORD-10489,2023-10-23,SUP-004,DeltaSupply Co.,2,CN,FCA,Mechanical,Prague,39,2,4,3,48,40,False,False,False
+ORD-10490,2023-11-21,SUP-004,DeltaSupply Co.,2,CN,FCA,Electronics,Warsaw,51,1,1,1,54,50,False,True,True
+ORD-10491,2023-12-22,SUP-005,EpsilonTech Sp. z o.o.,1,PL,FCA,Packaging,Vienna,8,1,2,2,13,8,False,True,False
+ORD-10492,2023-10-25,SUP-004,DeltaSupply Co.,2,CN,FCA,Packaging,Warsaw,43,1,2,2,48,40,False,False,False
+ORD-10493,2023-10-01,SUP-003,GammaParts S.A.,2,ES,DDP,Electronics,Prague,16,1,3,1,21,20,False,False,False
+ORD-10494,2023-06-15,SUP-004,DeltaSupply Co.,2,CN,DDP,Packaging,Vienna,74,1,3,1,79,40,False,False,True
+ORD-10495,2023-06-25,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DAP,Raw Materials,Warsaw,6,1,3,1,11,6,False,False,False
+ORD-10496,2023-01-09,SUP-001,AlphaComponents GmbH,1,DE,FCA,Raw Materials,Berlin,7,1,4,2,14,17,True,True,False
+ORD-10497,2023-08-08,SUP-004,DeltaSupply Co.,2,CN,EXW,Electronics,Berlin,43,2,3,2,50,40,False,False,False
+ORD-10498,2023-02-17,SUP-002,BetaManufacturing Ltd,1,PL,DAP,Packaging,Vienna,6,1,3,2,12,9,False,False,False
+ORD-10499,2023-01-27,SUP-003,GammaParts S.A.,2,ES,DDP,Mechanical,Vienna,21,1,3,2,27,25,False,True,False
+ORD-10500,2023-12-27,SUP-004,DeltaSupply Co.,2,CN,FCA,Electronics,Berlin,31,0,2,1,34,50,True,True,False
+ORD-10501,2023-10-31,SUP-001,AlphaComponents GmbH,1,DE,DAP,Mechanical,Prague,10,1,2,3,16,13,False,False,False
+ORD-10502,2023-03-03,SUP-001,AlphaComponents GmbH,1,DE,DDP,Packaging,Prague,13,2,2,3,20,13,False,False,True
+ORD-10503,2023-04-28,SUP-004,DeltaSupply Co.,2,CN,DAP,Electronics,Warsaw,32,2,3,3,40,40,True,False,False
+ORD-10504,2023-06-03,SUP-003,GammaParts S.A.,2,ES,DDP,Packaging,Berlin,14,1,4,2,21,20,False,False,False
+ORD-10505,2023-10-16,SUP-001,AlphaComponents GmbH,1,DE,FCA,Consumables,Berlin,15,0,4,1,20,13,False,False,False
+ORD-10506,2023-11-18,SUP-003,GammaParts S.A.,2,ES,FCA,Mechanical,Prague,23,1,2,1,27,25,False,True,False
+ORD-10507,2023-02-21,SUP-002,BetaManufacturing Ltd,1,PL,FCA,Electronics,Warsaw,4,2,1,1,8,9,True,False,False
+ORD-10508,2023-06-11,SUP-003,GammaParts S.A.,2,ES,EXW,Raw Materials,Berlin,20,0,5,2,27,20,False,False,True
+ORD-10509,2023-10-11,SUP-001,AlphaComponents GmbH,1,DE,EXW,Mechanical,Budapest,11,1,3,2,17,13,False,False,False
+ORD-10510,2023-04-16,SUP-001,AlphaComponents GmbH,1,DE,DDP,Packaging,Budapest,8,2,3,2,15,13,False,False,False
+ORD-10511,2023-11-27,SUP-004,DeltaSupply Co.,2,CN,FCA,Packaging,Berlin,47,2,3,2,54,50,False,True,False
+ORD-10512,2023-05-04,SUP-004,DeltaSupply Co.,2,CN,DAP,Electronics,Budapest,31,1,3,3,38,40,True,False,False
+ORD-10513,2023-07-04,SUP-005,EpsilonTech Sp. z o.o.,1,PL,FCA,Electronics,Berlin,4,0,3,2,9,6,False,False,False
+ORD-10514,2023-07-07,SUP-005,EpsilonTech Sp. z o.o.,1,PL,FCA,Raw Materials,Berlin,6,2,2,3,13,6,False,False,False
+ORD-10515,2023-10-28,SUP-001,AlphaComponents GmbH,1,DE,DDP,Electronics,Vienna,7,1,2,0,10,13,True,False,False
+ORD-10516,2023-07-23,SUP-001,AlphaComponents GmbH,1,DE,FCA,Electronics,Budapest,11,3,3,2,19,13,False,False,False
+ORD-10517,2023-02-12,SUP-004,DeltaSupply Co.,2,CN,DDP,Raw Materials,Budapest,23,1,2,1,27,40,True,False,False
+ORD-10518,2023-06-08,SUP-003,GammaParts S.A.,2,ES,DDP,Electronics,Berlin,23,2,1,2,28,20,False,False,False
+ORD-10519,2023-07-20,SUP-005,EpsilonTech Sp. z o.o.,1,PL,EXW,Packaging,Warsaw,6,2,4,1,13,6,False,False,False
+ORD-10520,2023-01-30,SUP-004,DeltaSupply Co.,2,CN,DAP,Mechanical,Prague,36,0,2,2,40,50,True,True,False
+ORD-10521,2023-11-08,SUP-004,DeltaSupply Co.,2,CN,DAP,Consumables,Berlin,52,1,2,2,57,50,False,True,False
+ORD-10522,2023-12-26,SUP-001,AlphaComponents GmbH,1,DE,EXW,Mechanical,Prague,12,3,1,2,18,17,False,True,False
+ORD-10523,2023-05-13,SUP-005,EpsilonTech Sp. z o.o.,1,PL,EXW,Consumables,Berlin,9,2,2,1,14,6,False,False,False
+ORD-10524,2023-06-21,SUP-001,AlphaComponents GmbH,1,DE,DAP,Electronics,Vienna,11,3,0,3,17,13,False,False,False
+ORD-10525,2023-11-18,SUP-003,GammaParts S.A.,2,ES,EXW,Consumables,Prague,16,1,2,2,21,25,True,True,False
+ORD-10526,2023-10-18,SUP-001,AlphaComponents GmbH,1,DE,EXW,Raw Materials,Berlin,7,2,5,1,15,13,False,False,False
+ORD-10527,2023-12-12,SUP-001,AlphaComponents GmbH,1,DE,DAP,Consumables,Berlin,15,1,3,2,21,17,False,True,False
+ORD-10528,2023-05-06,SUP-001,AlphaComponents GmbH,1,DE,FCA,Electronics,Vienna,10,2,4,1,17,13,False,False,False
+ORD-10529,2023-01-19,SUP-002,BetaManufacturing Ltd,1,PL,DDP,Mechanical,Prague,11,0,2,2,15,11,False,True,False
+ORD-10530,2023-08-02,SUP-003,GammaParts S.A.,2,ES,EXW,Mechanical,Vienna,28,2,3,1,34,20,False,False,True
+ORD-10531,2023-07-10,SUP-001,AlphaComponents GmbH,1,DE,DDP,Consumables,Warsaw,13,0,2,1,16,13,False,False,False
+ORD-10532,2023-01-24,SUP-002,BetaManufacturing Ltd,1,PL,FCA,Consumables,Warsaw,10,2,2,1,15,11,False,True,True
+ORD-10533,2023-06-17,SUP-003,GammaParts S.A.,2,ES,DAP,Packaging,Prague,27,1,2,1,31,20,False,False,False
+ORD-10534,2023-05-30,SUP-003,GammaParts S.A.,2,ES,DDP,Mechanical,Vienna,21,1,2,2,26,20,False,False,False
+ORD-10535,2023-10-30,SUP-004,DeltaSupply Co.,2,CN,DDP,Packaging,Berlin,82,1,3,2,88,40,False,False,True
+ORD-10536,2023-07-29,SUP-002,BetaManufacturing Ltd,1,PL,EXW,Electronics,Budapest,10,1,3,0,14,9,False,False,False
+ORD-10537,2023-01-01,SUP-001,AlphaComponents GmbH,1,DE,EXW,Packaging,Prague,19,1,2,1,23,17,False,True,False
+ORD-10538,2023-09-29,SUP-001,AlphaComponents GmbH,1,DE,FCA,Mechanical,Prague,7,2,2,2,13,13,True,False,True
+ORD-10539,2023-12-31,SUP-001,AlphaComponents GmbH,1,DE,DDP,Mechanical,Warsaw,15,2,4,0,21,17,False,True,False
+ORD-10540,2023-12-25,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DAP,Raw Materials,Prague,9,2,2,1,14,8,False,True,False
+ORD-10541,2023-09-16,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DAP,Electronics,Prague,5,2,2,3,12,6,False,False,False
+ORD-10542,2023-02-01,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DDP,Consumables,Berlin,3,1,1,2,7,6,False,False,False
+ORD-10543,2023-06-11,SUP-003,GammaParts S.A.,2,ES,EXW,Packaging,Prague,22,1,3,2,28,20,False,False,True
+ORD-10544,2023-05-20,SUP-003,GammaParts S.A.,2,ES,DDP,Raw Materials,Berlin,23,1,2,2,28,20,False,False,False
+ORD-10545,2023-03-21,SUP-005,EpsilonTech Sp. z o.o.,1,PL,FCA,Electronics,Prague,7,2,2,2,13,6,False,False,False
+ORD-10546,2023-03-03,SUP-003,GammaParts S.A.,2,ES,FCA,Raw Materials,Berlin,18,2,2,0,22,20,False,False,False
+ORD-10547,2023-05-16,SUP-003,GammaParts S.A.,2,ES,DDP,Raw Materials,Warsaw,21,0,1,1,23,20,False,False,True
+ORD-10548,2023-01-21,SUP-003,GammaParts S.A.,2,ES,DDP,Consumables,Vienna,25,1,3,2,31,25,False,True,False
+ORD-10549,2023-07-02,SUP-001,AlphaComponents GmbH,1,DE,EXW,Mechanical,Warsaw,6,1,4,1,12,13,True,False,False
+ORD-10550,2023-01-16,SUP-003,GammaParts S.A.,2,ES,DDP,Mechanical,Prague,23,2,4,0,29,25,False,True,True
+ORD-10551,2023-02-22,SUP-001,AlphaComponents GmbH,1,DE,DAP,Raw Materials,Berlin,10,2,4,2,18,13,False,False,False
+ORD-10552,2023-04-24,SUP-001,AlphaComponents GmbH,1,DE,EXW,Electronics,Prague,13,1,3,2,19,13,False,False,False
+ORD-10553,2023-10-28,SUP-001,AlphaComponents GmbH,1,DE,DAP,Consumables,Warsaw,7,2,3,2,14,13,False,False,False
+ORD-10554,2023-11-27,SUP-001,AlphaComponents GmbH,1,DE,DAP,Mechanical,Berlin,15,1,0,2,18,17,False,True,False
+ORD-10555,2023-01-22,SUP-003,GammaParts S.A.,2,ES,DDP,Electronics,Warsaw,31,2,3,2,38,25,False,True,True
+ORD-10556,2023-07-22,SUP-005,EpsilonTech Sp. z o.o.,1,PL,FCA,Raw Materials,Prague,6,2,3,1,12,6,False,False,False
+ORD-10557,2023-04-20,SUP-002,BetaManufacturing Ltd,1,PL,EXW,Packaging,Vienna,7,1,4,2,14,9,False,False,True
+ORD-10558,2023-01-18,SUP-004,DeltaSupply Co.,2,CN,DDP,Mechanical,Budapest,49,2,0,1,52,50,False,True,False
+ORD-10559,2023-07-30,SUP-003,GammaParts S.A.,2,ES,DAP,Raw Materials,Prague,29,1,2,1,33,20,False,False,True
+ORD-10560,2023-07-16,SUP-001,AlphaComponents GmbH,1,DE,DDP,Packaging,Berlin,7,1,3,2,13,13,True,False,False
+ORD-10561,2023-07-15,SUP-005,EpsilonTech Sp. z o.o.,1,PL,FCA,Electronics,Vienna,6,2,3,1,12,6,False,False,False
+ORD-10562,2023-06-26,SUP-005,EpsilonTech Sp. z o.o.,1,PL,EXW,Raw Materials,Budapest,7,2,3,1,13,6,False,False,False
+ORD-10563,2023-04-03,SUP-004,DeltaSupply Co.,2,CN,DDP,Packaging,Budapest,16,2,2,1,21,40,True,False,False
+ORD-10564,2023-01-30,SUP-001,AlphaComponents GmbH,1,DE,EXW,Packaging,Prague,17,1,4,2,24,17,False,True,False
+ORD-10565,2023-03-23,SUP-005,EpsilonTech Sp. z o.o.,1,PL,EXW,Mechanical,Berlin,7,0,4,2,13,6,False,False,False
+ORD-10566,2023-04-23,SUP-005,EpsilonTech Sp. z o.o.,1,PL,EXW,Electronics,Prague,5,2,1,2,10,6,False,False,False
+ORD-10567,2023-05-02,SUP-002,BetaManufacturing Ltd,1,PL,DAP,Mechanical,Vienna,5,0,1,2,8,9,True,False,False
+ORD-10568,2023-10-16,SUP-003,GammaParts S.A.,2,ES,FCA,Consumables,Berlin,15,3,2,0,20,20,True,False,False
+ORD-10569,2023-03-31,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DAP,Packaging,Warsaw,4,2,2,1,9,6,False,False,False
+ORD-10570,2023-04-23,SUP-002,BetaManufacturing Ltd,1,PL,DAP,Consumables,Prague,8,2,4,3,17,9,False,False,False
+ORD-10571,2023-04-14,SUP-003,GammaParts S.A.,2,ES,DDP,Consumables,Vienna,26,0,2,1,29,20,False,False,True
+ORD-10572,2023-01-12,SUP-003,GammaParts S.A.,2,ES,DAP,Electronics,Berlin,20,0,1,2,23,25,True,True,False
+ORD-10573,2023-02-07,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DAP,Packaging,Prague,8,1,2,3,14,6,False,False,False
+ORD-10574,2023-06-15,SUP-003,GammaParts S.A.,2,ES,FCA,Packaging,Berlin,13,0,2,1,16,20,True,False,False
+ORD-10575,2023-03-31,SUP-004,DeltaSupply Co.,2,CN,EXW,Packaging,Budapest,23,1,3,2,29,40,True,False,True
+ORD-10576,2023-03-31,SUP-002,BetaManufacturing Ltd,1,PL,DDP,Consumables,Vienna,6,2,2,1,11,9,False,False,False
+ORD-10577,2023-12-26,SUP-002,BetaManufacturing Ltd,1,PL,DAP,Electronics,Prague,16,3,4,2,25,11,False,True,True
+ORD-10578,2023-06-12,SUP-002,BetaManufacturing Ltd,1,PL,DDP,Consumables,Budapest,5,2,4,2,13,9,False,False,True
+ORD-10579,2023-09-12,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DDP,Electronics,Warsaw,6,2,3,1,12,6,False,False,False
+ORD-10580,2023-03-27,SUP-003,GammaParts S.A.,2,ES,EXW,Packaging,Warsaw,22,2,2,1,27,20,False,False,False
+ORD-10581,2023-05-16,SUP-004,DeltaSupply Co.,2,CN,EXW,Electronics,Warsaw,21,2,3,1,27,40,True,False,False
+ORD-10582,2023-01-01,SUP-003,GammaParts S.A.,2,ES,FCA,Electronics,Prague,27,1,3,1,32,25,False,True,False
+ORD-10583,2023-09-10,SUP-002,BetaManufacturing Ltd,1,PL,FCA,Raw Materials,Vienna,7,1,3,2,13,9,False,False,True
+ORD-10584,2023-10-23,SUP-001,AlphaComponents GmbH,1,DE,DDP,Raw Materials,Berlin,7,1,4,1,13,13,True,False,False
+ORD-10585,2023-01-18,SUP-004,DeltaSupply Co.,2,CN,EXW,Electronics,Vienna,43,1,4,2,50,50,True,True,False
+ORD-10586,2023-06-25,SUP-001,AlphaComponents GmbH,1,DE,DDP,Electronics,Prague,14,1,3,2,20,13,False,False,False
+ORD-10587,2023-02-17,SUP-001,AlphaComponents GmbH,1,DE,FCA,Consumables,Budapest,9,1,4,1,15,13,False,False,False
+ORD-10588,2023-12-01,SUP-001,AlphaComponents GmbH,1,DE,DDP,Raw Materials,Prague,19,2,3,2,26,17,False,True,False
+ORD-10589,2023-06-19,SUP-001,AlphaComponents GmbH,1,DE,FCA,Electronics,Berlin,7,2,4,2,15,13,False,False,False
+ORD-10590,2023-05-16,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DDP,Consumables,Vienna,6,3,2,1,12,6,False,False,False
+ORD-10591,2023-07-21,SUP-001,AlphaComponents GmbH,1,DE,DDP,Electronics,Prague,12,2,1,2,17,13,False,False,False
+ORD-10592,2023-01-02,SUP-001,AlphaComponents GmbH,1,DE,FCA,Packaging,Vienna,17,1,4,2,24,17,False,True,False
+ORD-10593,2023-01-14,SUP-002,BetaManufacturing Ltd,1,PL,DAP,Electronics,Vienna,14,1,3,1,19,11,False,True,False
+ORD-10594,2023-06-07,SUP-004,DeltaSupply Co.,2,CN,FCA,Electronics,Prague,34,0,2,2,38,40,True,False,True
+ORD-10595,2023-11-25,SUP-003,GammaParts S.A.,2,ES,EXW,Electronics,Berlin,20,1,3,0,24,25,True,True,False
+ORD-10596,2023-04-06,SUP-004,DeltaSupply Co.,2,CN,FCA,Packaging,Vienna,34,1,2,3,40,40,True,False,False
+ORD-10597,2023-04-26,SUP-004,DeltaSupply Co.,2,CN,DAP,Packaging,Budapest,26,2,3,1,32,40,True,False,True
+ORD-10598,2023-02-13,SUP-002,BetaManufacturing Ltd,1,PL,FCA,Electronics,Budapest,8,2,2,2,14,9,False,False,False
+ORD-10599,2023-10-11,SUP-005,EpsilonTech Sp. z o.o.,1,PL,FCA,Mechanical,Prague,4,1,3,0,8,6,False,False,False
+ORD-10600,2023-10-21,SUP-005,EpsilonTech Sp. z o.o.,1,PL,EXW,Raw Materials,Prague,2,2,4,1,9,6,False,False,False
+ORD-10601,2023-01-18,SUP-001,AlphaComponents GmbH,1,DE,DDP,Raw Materials,Budapest,12,2,1,1,16,17,True,True,False
+ORD-10602,2023-03-30,SUP-001,AlphaComponents GmbH,1,DE,DDP,Raw Materials,Berlin,24,2,2,1,29,13,False,False,True
+ORD-10603,2023-01-22,SUP-002,BetaManufacturing Ltd,1,PL,DDP,Mechanical,Prague,10,4,3,1,18,11,False,True,False
+ORD-10604,2023-05-13,SUP-002,BetaManufacturing Ltd,1,PL,DAP,Consumables,Warsaw,9,2,3,2,16,9,False,False,False
+ORD-10605,2023-07-23,SUP-004,DeltaSupply Co.,2,CN,FCA,Consumables,Vienna,52,1,3,1,57,40,False,False,False
+ORD-10606,2023-10-28,SUP-001,AlphaComponents GmbH,1,DE,DAP,Consumables,Prague,13,1,2,1,17,13,False,False,False
+ORD-10607,2023-03-17,SUP-004,DeltaSupply Co.,2,CN,DAP,Mechanical,Budapest,43,2,1,2,48,40,False,False,False
+ORD-10608,2023-02-21,SUP-001,AlphaComponents GmbH,1,DE,EXW,Consumables,Budapest,9,0,2,1,12,13,True,False,False
+ORD-10609,2023-07-16,SUP-004,DeltaSupply Co.,2,CN,FCA,Packaging,Budapest,56,2,1,1,60,40,False,False,False
+ORD-10610,2023-05-22,SUP-001,AlphaComponents GmbH,1,DE,FCA,Mechanical,Budapest,15,3,1,0,19,13,False,False,False
+ORD-10611,2023-06-19,SUP-001,AlphaComponents GmbH,1,DE,FCA,Raw Materials,Warsaw,17,2,2,2,23,13,False,False,False
+ORD-10612,2023-01-11,SUP-003,GammaParts S.A.,2,ES,EXW,Packaging,Vienna,10,2,3,2,17,25,True,True,False
+ORD-10613,2023-12-23,SUP-003,GammaParts S.A.,2,ES,DDP,Raw Materials,Berlin,17,2,2,2,23,25,True,True,False
+ORD-10614,2023-06-14,SUP-003,GammaParts S.A.,2,ES,DAP,Raw Materials,Prague,13,1,2,2,18,20,True,False,False
+ORD-10615,2023-04-19,SUP-002,BetaManufacturing Ltd,1,PL,FCA,Raw Materials,Prague,9,1,0,2,12,9,False,False,True
+ORD-10616,2023-01-29,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DAP,Packaging,Berlin,7,1,5,2,15,8,False,True,False
+ORD-10617,2023-07-26,SUP-003,GammaParts S.A.,2,ES,DAP,Consumables,Budapest,13,2,4,2,21,20,False,False,False
+ORD-10618,2023-04-13,SUP-002,BetaManufacturing Ltd,1,PL,DAP,Mechanical,Berlin,8,2,0,1,11,9,False,False,False
+ORD-10619,2023-07-04,SUP-004,DeltaSupply Co.,2,CN,EXW,Electronics,Vienna,34,3,2,1,40,40,True,False,True
+ORD-10620,2023-07-23,SUP-004,DeltaSupply Co.,2,CN,DAP,Consumables,Warsaw,45,1,2,2,50,40,False,False,False
+ORD-10621,2023-09-08,SUP-002,BetaManufacturing Ltd,1,PL,FCA,Packaging,Berlin,9,0,2,2,13,9,False,False,False
+ORD-10622,2023-06-29,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DAP,Consumables,Vienna,7,1,1,2,11,6,False,False,False
+ORD-10623,2023-07-17,SUP-003,GammaParts S.A.,2,ES,DDP,Electronics,Budapest,15,1,2,1,19,20,True,False,False
+ORD-10624,2023-12-13,SUP-002,BetaManufacturing Ltd,1,PL,DAP,Mechanical,Prague,8,0,3,2,13,11,False,True,False
+ORD-10625,2023-03-09,SUP-001,AlphaComponents GmbH,1,DE,DAP,Raw Materials,Budapest,13,1,2,1,17,13,False,False,False
+ORD-10626,2023-11-08,SUP-002,BetaManufacturing Ltd,1,PL,EXW,Packaging,Vienna,11,2,2,2,17,11,False,True,False
+ORD-10627,2023-06-28,SUP-004,DeltaSupply Co.,2,CN,FCA,Raw Materials,Berlin,39,3,3,2,47,40,False,False,False
+ORD-10628,2023-11-16,SUP-003,GammaParts S.A.,2,ES,DAP,Consumables,Warsaw,22,3,3,1,29,25,False,True,False
+ORD-10629,2023-10-15,SUP-005,EpsilonTech Sp. z o.o.,1,PL,EXW,Packaging,Budapest,8,2,2,1,13,6,False,False,False
+ORD-10630,2023-09-04,SUP-003,GammaParts S.A.,2,ES,EXW,Electronics,Vienna,19,2,3,2,26,20,False,False,False
+ORD-10631,2023-12-02,SUP-003,GammaParts S.A.,2,ES,DDP,Packaging,Vienna,30,2,3,2,37,25,False,True,False
+ORD-10632,2023-05-04,SUP-002,BetaManufacturing Ltd,1,PL,FCA,Consumables,Budapest,7,2,2,2,13,9,False,False,True
+ORD-10633,2023-01-14,SUP-003,GammaParts S.A.,2,ES,EXW,Mechanical,Vienna,19,1,2,1,23,25,True,True,False
+ORD-10634,2023-07-18,SUP-004,DeltaSupply Co.,2,CN,DDP,Raw Materials,Budapest,51,1,2,3,57,40,False,False,True
+ORD-10635,2023-12-18,SUP-003,GammaParts S.A.,2,ES,EXW,Mechanical,Prague,24,2,2,2,30,25,False,True,False
+ORD-10636,2023-03-29,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DDP,Packaging,Budapest,4,2,3,2,11,6,False,False,False
+ORD-10637,2023-08-30,SUP-003,GammaParts S.A.,2,ES,DDP,Electronics,Vienna,12,1,3,1,17,20,True,False,False
+ORD-10638,2023-04-24,SUP-003,GammaParts S.A.,2,ES,FCA,Electronics,Vienna,20,0,3,1,24,20,False,False,False
+ORD-10639,2023-05-14,SUP-003,GammaParts S.A.,2,ES,DAP,Packaging,Prague,20,2,2,2,26,20,False,False,False
+ORD-10640,2023-11-21,SUP-004,DeltaSupply Co.,2,CN,DAP,Electronics,Budapest,46,1,1,0,48,50,True,True,False
+ORD-10641,2023-09-14,SUP-004,DeltaSupply Co.,2,CN,EXW,Mechanical,Prague,38,0,3,1,42,40,False,False,False
+ORD-10642,2023-03-19,SUP-004,DeltaSupply Co.,2,CN,EXW,Electronics,Berlin,40,1,2,2,45,40,False,False,False
+ORD-10643,2023-08-23,SUP-004,DeltaSupply Co.,2,CN,DAP,Consumables,Berlin,37,2,3,0,42,40,False,False,False
+ORD-10644,2023-11-20,SUP-004,DeltaSupply Co.,2,CN,DAP,Packaging,Vienna,77,2,2,1,82,50,False,True,True
+ORD-10645,2023-05-21,SUP-001,AlphaComponents GmbH,1,DE,DDP,Raw Materials,Berlin,15,1,1,2,19,13,False,False,False
+ORD-10646,2023-03-08,SUP-004,DeltaSupply Co.,2,CN,FCA,Electronics,Prague,24,2,4,2,32,40,True,False,False
+ORD-10647,2023-07-16,SUP-004,DeltaSupply Co.,2,CN,DDP,Raw Materials,Budapest,44,3,3,2,52,40,False,False,False
+ORD-10648,2023-06-14,SUP-003,GammaParts S.A.,2,ES,DDP,Electronics,Budapest,58,3,2,3,66,20,False,False,True
+ORD-10649,2023-11-17,SUP-001,AlphaComponents GmbH,1,DE,EXW,Electronics,Berlin,12,3,3,1,19,17,False,True,False
+ORD-10650,2023-02-22,SUP-003,GammaParts S.A.,2,ES,EXW,Mechanical,Budapest,19,0,3,2,24,20,False,False,False
+ORD-10651,2023-01-24,SUP-002,BetaManufacturing Ltd,1,PL,FCA,Electronics,Vienna,8,2,4,1,15,11,False,True,False
+ORD-10652,2023-09-26,SUP-005,EpsilonTech Sp. z o.o.,1,PL,EXW,Consumables,Berlin,4,3,4,2,13,6,False,False,False
+ORD-10653,2023-04-07,SUP-004,DeltaSupply Co.,2,CN,DAP,Packaging,Prague,43,3,2,1,49,40,False,False,False
+ORD-10654,2023-03-09,SUP-002,BetaManufacturing Ltd,1,PL,DDP,Mechanical,Warsaw,10,3,3,1,17,9,False,False,False
+ORD-10655,2023-12-31,SUP-001,AlphaComponents GmbH,1,DE,FCA,Packaging,Warsaw,20,1,2,2,25,17,False,True,False
+ORD-10656,2023-11-16,SUP-003,GammaParts S.A.,2,ES,DAP,Consumables,Warsaw,29,2,3,2,36,25,False,True,False
+ORD-10657,2023-12-20,SUP-001,AlphaComponents GmbH,1,DE,FCA,Electronics,Prague,15,2,0,1,18,17,False,True,False
+ORD-10658,2023-05-10,SUP-001,AlphaComponents GmbH,1,DE,DDP,Consumables,Berlin,12,1,3,1,17,13,False,False,False
+ORD-10659,2023-08-04,SUP-001,AlphaComponents GmbH,1,DE,EXW,Packaging,Budapest,17,3,2,1,23,13,False,False,False
+ORD-10660,2023-12-25,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DAP,Consumables,Warsaw,7,1,3,1,12,8,False,True,False
+ORD-10661,2023-02-24,SUP-003,GammaParts S.A.,2,ES,DDP,Electronics,Budapest,12,2,3,1,18,20,True,False,False
+ORD-10662,2023-04-14,SUP-003,GammaParts S.A.,2,ES,EXW,Consumables,Prague,22,1,3,2,28,20,False,False,False
+ORD-10663,2023-10-08,SUP-002,BetaManufacturing Ltd,1,PL,FCA,Electronics,Berlin,7,2,2,1,12,9,False,False,False
+ORD-10664,2023-01-02,SUP-003,GammaParts S.A.,2,ES,DAP,Mechanical,Warsaw,21,1,2,0,24,25,True,True,False
+ORD-10665,2023-03-18,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DAP,Raw Materials,Budapest,5,1,2,1,9,6,False,False,False
+ORD-10666,2023-11-26,SUP-001,AlphaComponents GmbH,1,DE,EXW,Packaging,Vienna,14,2,3,1,20,17,False,True,False
+ORD-10667,2023-02-21,SUP-004,DeltaSupply Co.,2,CN,EXW,Electronics,Warsaw,27,1,2,1,31,40,True,False,True
+ORD-10668,2023-08-07,SUP-003,GammaParts S.A.,2,ES,DAP,Packaging,Warsaw,24,1,2,2,29,20,False,False,False
+ORD-10669,2023-12-06,SUP-001,AlphaComponents GmbH,1,DE,EXW,Mechanical,Vienna,17,1,1,1,20,17,False,True,False
+ORD-10670,2023-05-18,SUP-004,DeltaSupply Co.,2,CN,EXW,Consumables,Warsaw,48,2,3,3,56,40,False,False,True
+ORD-10671,2023-02-28,SUP-003,GammaParts S.A.,2,ES,EXW,Mechanical,Prague,19,1,2,0,22,20,False,False,False
+ORD-10672,2023-08-04,SUP-004,DeltaSupply Co.,2,CN,DAP,Raw Materials,Berlin,34,1,3,1,39,40,True,False,False
+ORD-10673,2023-03-23,SUP-002,BetaManufacturing Ltd,1,PL,FCA,Electronics,Budapest,7,1,4,1,13,9,False,False,False
+ORD-10674,2023-04-03,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DAP,Raw Materials,Vienna,8,2,3,2,15,6,False,False,False
+ORD-10675,2023-09-07,SUP-002,BetaManufacturing Ltd,1,PL,FCA,Raw Materials,Prague,8,0,2,2,12,9,False,False,False
+ORD-10676,2023-05-14,SUP-001,AlphaComponents GmbH,1,DE,DDP,Electronics,Warsaw,11,0,2,3,16,13,False,False,False
+ORD-10677,2023-09-25,SUP-003,GammaParts S.A.,2,ES,DAP,Consumables,Budapest,23,1,3,1,28,20,False,False,False
+ORD-10678,2023-09-04,SUP-004,DeltaSupply Co.,2,CN,DDP,Mechanical,Prague,20,1,4,1,26,40,True,False,False
+ORD-10679,2023-01-28,SUP-005,EpsilonTech Sp. z o.o.,1,PL,FCA,Consumables,Berlin,7,1,4,3,15,8,False,True,False
+ORD-10680,2023-02-08,SUP-004,DeltaSupply Co.,2,CN,DDP,Mechanical,Vienna,57,1,0,2,60,40,False,False,True
+ORD-10681,2023-01-26,SUP-003,GammaParts S.A.,2,ES,FCA,Packaging,Budapest,18,2,1,2,23,25,True,True,False
+ORD-10682,2023-02-10,SUP-004,DeltaSupply Co.,2,CN,FCA,Mechanical,Budapest,27,1,3,1,32,40,True,False,False
+ORD-10683,2023-08-17,SUP-001,AlphaComponents GmbH,1,DE,DAP,Raw Materials,Prague,13,1,3,2,19,13,False,False,False
+ORD-10684,2023-07-31,SUP-001,AlphaComponents GmbH,1,DE,DAP,Raw Materials,Budapest,10,1,2,2,15,13,False,False,False
+ORD-10685,2023-11-13,SUP-001,AlphaComponents GmbH,1,DE,DDP,Consumables,Budapest,15,1,3,2,21,17,False,True,False
+ORD-10686,2023-07-06,SUP-004,DeltaSupply Co.,2,CN,FCA,Packaging,Berlin,42,1,3,1,47,40,False,False,True
+ORD-10687,2023-11-14,SUP-003,GammaParts S.A.,2,ES,FCA,Consumables,Vienna,18,1,3,2,24,25,True,True,False
+ORD-10688,2023-12-04,SUP-001,AlphaComponents GmbH,1,DE,EXW,Electronics,Vienna,13,2,0,1,16,17,True,True,False
+ORD-10689,2023-09-25,SUP-003,GammaParts S.A.,2,ES,DAP,Consumables,Warsaw,17,1,2,1,21,20,False,False,False
+ORD-10690,2023-03-13,SUP-002,BetaManufacturing Ltd,1,PL,DAP,Raw Materials,Prague,8,1,0,0,9,9,True,False,False
+ORD-10691,2023-04-11,SUP-003,GammaParts S.A.,2,ES,DDP,Consumables,Prague,15,2,0,1,18,20,True,False,False
+ORD-10692,2023-06-23,SUP-004,DeltaSupply Co.,2,CN,DAP,Mechanical,Prague,30,3,2,2,37,40,True,False,False
+ORD-10693,2023-08-19,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DDP,Electronics,Budapest,6,0,3,2,11,6,False,False,False
+ORD-10694,2023-09-29,SUP-004,DeltaSupply Co.,2,CN,FCA,Electronics,Budapest,39,5,3,1,48,40,False,False,True
+ORD-10695,2023-09-18,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DDP,Raw Materials,Berlin,7,1,1,1,10,6,False,False,False
+ORD-10696,2023-07-18,SUP-002,BetaManufacturing Ltd,1,PL,EXW,Electronics,Budapest,8,1,2,1,12,9,False,False,False
+ORD-10697,2023-08-03,SUP-005,EpsilonTech Sp. z o.o.,1,PL,EXW,Raw Materials,Berlin,8,1,2,2,13,6,False,False,True
+ORD-10698,2023-05-31,SUP-004,DeltaSupply Co.,2,CN,DDP,Packaging,Berlin,28,2,3,3,36,40,True,False,False
+ORD-10699,2023-12-25,SUP-004,DeltaSupply Co.,2,CN,EXW,Consumables,Budapest,42,2,4,2,50,50,True,True,True
+ORD-10700,2023-12-31,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DDP,Packaging,Budapest,6,1,3,2,12,8,False,True,False
+ORD-10701,2023-11-16,SUP-002,BetaManufacturing Ltd,1,PL,DDP,Mechanical,Vienna,11,0,1,2,14,11,False,True,False
+ORD-10702,2023-10-05,SUP-002,BetaManufacturing Ltd,1,PL,DAP,Consumables,Vienna,8,2,2,1,13,9,False,False,False
+ORD-10703,2023-09-03,SUP-003,GammaParts S.A.,2,ES,EXW,Consumables,Prague,22,2,1,1,26,20,False,False,False
+ORD-10704,2023-09-25,SUP-004,DeltaSupply Co.,2,CN,DDP,Electronics,Prague,34,1,2,1,38,40,True,False,False
+ORD-10705,2023-04-13,SUP-001,AlphaComponents GmbH,1,DE,EXW,Electronics,Berlin,10,1,1,2,14,13,False,False,False
+ORD-10706,2023-02-01,SUP-003,GammaParts S.A.,2,ES,DDP,Mechanical,Vienna,17,2,1,2,22,20,False,False,False
+ORD-10707,2023-07-03,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DDP,Electronics,Warsaw,9,1,3,2,15,6,False,False,False
+ORD-10708,2023-05-02,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DAP,Raw Materials,Vienna,7,2,3,2,14,6,False,False,False
+ORD-10709,2023-08-02,SUP-004,DeltaSupply Co.,2,CN,DAP,Raw Materials,Vienna,47,1,3,1,52,40,False,False,True
+ORD-10710,2023-04-14,SUP-001,AlphaComponents GmbH,1,DE,DDP,Packaging,Prague,15,1,2,1,19,13,False,False,False
+ORD-10711,2023-10-07,SUP-003,GammaParts S.A.,2,ES,DDP,Consumables,Berlin,15,1,4,1,21,20,False,False,False
+ORD-10712,2023-04-01,SUP-003,GammaParts S.A.,2,ES,DDP,Raw Materials,Warsaw,24,1,2,0,27,20,False,False,True
+ORD-10713,2023-03-03,SUP-002,BetaManufacturing Ltd,1,PL,EXW,Consumables,Prague,9,0,1,1,11,9,False,False,False
+ORD-10714,2023-03-08,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DAP,Packaging,Vienna,6,1,2,2,11,6,False,False,False
+ORD-10715,2023-12-30,SUP-003,GammaParts S.A.,2,ES,DDP,Raw Materials,Warsaw,45,3,3,2,53,25,False,True,True
+ORD-10716,2023-01-27,SUP-003,GammaParts S.A.,2,ES,EXW,Consumables,Budapest,28,2,3,2,35,25,False,True,True
+ORD-10717,2023-10-09,SUP-004,DeltaSupply Co.,2,CN,DDP,Consumables,Vienna,36,1,1,1,39,40,True,False,False
+ORD-10718,2023-02-04,SUP-002,BetaManufacturing Ltd,1,PL,FCA,Consumables,Berlin,8,1,3,3,15,9,False,False,False
+ORD-10719,2023-07-26,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DDP,Consumables,Berlin,3,2,2,2,9,6,False,False,False
+ORD-10720,2023-07-04,SUP-003,GammaParts S.A.,2,ES,FCA,Packaging,Budapest,16,1,3,1,21,20,False,False,False
+ORD-10721,2023-02-28,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DDP,Electronics,Prague,3,1,1,2,7,6,False,False,False
+ORD-10722,2023-05-05,SUP-005,EpsilonTech Sp. z o.o.,1,PL,FCA,Consumables,Vienna,7,2,2,2,13,6,False,False,True
+ORD-10723,2023-05-12,SUP-001,AlphaComponents GmbH,1,DE,DAP,Raw Materials,Vienna,8,0,2,2,12,13,True,False,False
+ORD-10724,2023-09-21,SUP-005,EpsilonTech Sp. z o.o.,1,PL,FCA,Packaging,Prague,3,0,2,2,7,6,False,False,False
+ORD-10725,2023-11-30,SUP-001,AlphaComponents GmbH,1,DE,DAP,Packaging,Budapest,18,1,2,2,23,17,False,True,False
+ORD-10726,2023-10-03,SUP-001,AlphaComponents GmbH,1,DE,DDP,Mechanical,Warsaw,6,1,3,2,12,13,True,False,False
+ORD-10727,2023-02-23,SUP-002,BetaManufacturing Ltd,1,PL,DAP,Raw Materials,Prague,6,2,0,1,9,9,True,False,False
+ORD-10728,2023-08-24,SUP-002,BetaManufacturing Ltd,1,PL,DAP,Electronics,Warsaw,8,1,3,2,14,9,False,False,False
+ORD-10729,2023-04-02,SUP-001,AlphaComponents GmbH,1,DE,DAP,Electronics,Budapest,10,2,2,1,15,13,False,False,False
+ORD-10730,2023-05-13,SUP-005,EpsilonTech Sp. z o.o.,1,PL,FCA,Mechanical,Prague,6,2,2,2,12,6,False,False,False
+ORD-10731,2023-01-09,SUP-004,DeltaSupply Co.,2,CN,DAP,Packaging,Warsaw,50,0,4,1,55,50,False,True,False
+ORD-10732,2023-10-27,SUP-005,EpsilonTech Sp. z o.o.,1,PL,EXW,Electronics,Warsaw,6,2,1,1,10,6,False,False,False
+ORD-10733,2023-05-29,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DAP,Electronics,Vienna,5,1,4,1,11,6,False,False,False
+ORD-10734,2023-07-15,SUP-003,GammaParts S.A.,2,ES,FCA,Raw Materials,Warsaw,15,2,1,1,19,20,True,False,False
+ORD-10735,2023-04-23,SUP-002,BetaManufacturing Ltd,1,PL,EXW,Consumables,Prague,8,1,2,1,12,9,False,False,False
+ORD-10736,2023-12-13,SUP-002,BetaManufacturing Ltd,1,PL,DAP,Packaging,Vienna,8,2,3,1,14,11,False,True,True
+ORD-10737,2023-03-14,SUP-005,EpsilonTech Sp. z o.o.,1,PL,FCA,Consumables,Warsaw,8,3,4,1,16,6,False,False,False
+ORD-10738,2023-02-13,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DDP,Consumables,Vienna,8,2,4,1,15,6,False,False,False
+ORD-10739,2023-03-14,SUP-004,DeltaSupply Co.,2,CN,EXW,Consumables,Berlin,32,2,3,2,39,40,True,False,False
+ORD-10740,2023-04-03,SUP-002,BetaManufacturing Ltd,1,PL,DAP,Electronics,Budapest,7,2,3,1,13,9,False,False,False
+ORD-10741,2023-11-27,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DAP,Raw Materials,Vienna,8,1,5,0,14,8,False,True,False
+ORD-10742,2023-04-12,SUP-003,GammaParts S.A.,2,ES,EXW,Electronics,Prague,21,0,2,1,24,20,False,False,False
+ORD-10743,2023-12-10,SUP-003,GammaParts S.A.,2,ES,EXW,Mechanical,Warsaw,29,1,4,1,35,25,False,True,False
+ORD-10744,2023-04-10,SUP-005,EpsilonTech Sp. z o.o.,1,PL,EXW,Electronics,Prague,8,1,3,1,13,6,False,False,False
+ORD-10745,2023-12-22,SUP-005,EpsilonTech Sp. z o.o.,1,PL,EXW,Packaging,Budapest,9,2,3,1,15,8,False,True,False
+ORD-10746,2023-03-28,SUP-003,GammaParts S.A.,2,ES,DDP,Raw Materials,Berlin,14,1,0,2,17,20,True,False,False
+ORD-10747,2023-07-04,SUP-004,DeltaSupply Co.,2,CN,FCA,Packaging,Vienna,32,1,4,1,38,40,True,False,False
+ORD-10748,2023-07-03,SUP-004,DeltaSupply Co.,2,CN,DAP,Raw Materials,Prague,27,1,4,3,35,40,True,False,True
+ORD-10749,2023-02-11,SUP-002,BetaManufacturing Ltd,1,PL,DDP,Consumables,Berlin,7,1,3,1,12,9,False,False,False
+ORD-10750,2023-02-08,SUP-003,GammaParts S.A.,2,ES,DAP,Electronics,Budapest,17,2,3,1,23,20,False,False,True
+ORD-10751,2023-07-27,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DAP,Consumables,Berlin,5,1,2,2,10,6,False,False,False
+ORD-10752,2023-10-06,SUP-005,EpsilonTech Sp. z o.o.,1,PL,FCA,Packaging,Budapest,4,2,3,1,10,6,False,False,False
+ORD-10753,2023-07-20,SUP-002,BetaManufacturing Ltd,1,PL,EXW,Packaging,Budapest,8,1,1,2,12,9,False,False,False
+ORD-10754,2023-09-14,SUP-002,BetaManufacturing Ltd,1,PL,EXW,Raw Materials,Prague,5,2,2,2,11,9,False,False,False
+ORD-10755,2023-12-06,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DDP,Electronics,Budapest,6,2,4,1,13,8,False,True,False
+ORD-10756,2023-08-17,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DDP,Mechanical,Budapest,5,2,3,1,11,6,False,False,False
+ORD-10757,2023-01-21,SUP-004,DeltaSupply Co.,2,CN,DDP,Packaging,Prague,26,1,3,1,31,50,True,True,False
+ORD-10758,2023-07-09,SUP-001,AlphaComponents GmbH,1,DE,EXW,Packaging,Berlin,11,1,1,1,14,13,False,False,False
+ORD-10759,2023-08-21,SUP-004,DeltaSupply Co.,2,CN,EXW,Raw Materials,Warsaw,42,0,4,2,48,40,False,False,True
+ORD-10760,2023-11-21,SUP-001,AlphaComponents GmbH,1,DE,DDP,Consumables,Vienna,13,2,2,1,18,17,False,True,False
+ORD-10761,2023-07-07,SUP-004,DeltaSupply Co.,2,CN,EXW,Raw Materials,Warsaw,24,0,2,2,28,40,True,False,False
+ORD-10762,2023-09-22,SUP-004,DeltaSupply Co.,2,CN,FCA,Mechanical,Vienna,34,1,2,2,39,40,True,False,False
+ORD-10763,2023-01-04,SUP-004,DeltaSupply Co.,2,CN,FCA,Consumables,Berlin,32,2,1,1,36,50,True,True,False
+ORD-10764,2023-02-09,SUP-002,BetaManufacturing Ltd,1,PL,DDP,Mechanical,Vienna,5,1,3,2,11,9,False,False,False
+ORD-10765,2023-03-22,SUP-002,BetaManufacturing Ltd,1,PL,DDP,Mechanical,Warsaw,9,2,1,1,13,9,False,False,False
+ORD-10766,2023-02-28,SUP-004,DeltaSupply Co.,2,CN,FCA,Packaging,Prague,28,3,1,2,34,40,True,False,False
+ORD-10767,2023-03-24,SUP-002,BetaManufacturing Ltd,1,PL,DAP,Consumables,Prague,9,3,2,2,16,9,False,False,False
+ORD-10768,2023-03-07,SUP-002,BetaManufacturing Ltd,1,PL,DDP,Electronics,Berlin,12,1,1,0,14,9,False,False,False
+ORD-10769,2023-10-21,SUP-005,EpsilonTech Sp. z o.o.,1,PL,EXW,Electronics,Berlin,7,0,2,2,11,6,False,False,False
+ORD-10770,2023-07-27,SUP-002,BetaManufacturing Ltd,1,PL,DAP,Consumables,Budapest,8,2,3,2,15,9,False,False,False
+ORD-10771,2023-04-21,SUP-003,GammaParts S.A.,2,ES,FCA,Electronics,Prague,13,1,2,2,18,20,True,False,False
+ORD-10772,2023-07-30,SUP-002,BetaManufacturing Ltd,1,PL,DDP,Mechanical,Budapest,9,2,4,1,16,9,False,False,False
+ORD-10773,2023-05-16,SUP-005,EpsilonTech Sp. z o.o.,1,PL,FCA,Consumables,Vienna,8,3,3,3,17,6,False,False,False
+ORD-10774,2023-02-05,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DDP,Consumables,Prague,3,1,2,2,8,6,False,False,False
+ORD-10775,2023-04-14,SUP-001,AlphaComponents GmbH,1,DE,FCA,Electronics,Budapest,8,2,4,2,16,13,False,False,False
+ORD-10776,2023-02-19,SUP-002,BetaManufacturing Ltd,1,PL,DAP,Consumables,Budapest,8,1,2,2,13,9,False,False,False
+ORD-10777,2023-03-02,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DAP,Consumables,Berlin,7,1,2,0,10,6,False,False,False
+ORD-10778,2023-08-04,SUP-004,DeltaSupply Co.,2,CN,FCA,Consumables,Warsaw,25,3,1,2,31,40,True,False,False
+ORD-10779,2023-07-15,SUP-002,BetaManufacturing Ltd,1,PL,DAP,Raw Materials,Budapest,10,0,3,2,15,9,False,False,False
+ORD-10780,2023-05-11,SUP-004,DeltaSupply Co.,2,CN,DAP,Mechanical,Berlin,35,4,1,2,42,40,False,False,False
+ORD-10781,2023-10-06,SUP-003,GammaParts S.A.,2,ES,DAP,Consumables,Berlin,17,2,3,1,23,20,False,False,False
+ORD-10782,2023-09-25,SUP-001,AlphaComponents GmbH,1,DE,FCA,Consumables,Warsaw,12,0,3,2,17,13,False,False,False
+ORD-10783,2023-07-29,SUP-002,BetaManufacturing Ltd,1,PL,FCA,Packaging,Berlin,9,2,3,2,16,9,False,False,False
+ORD-10784,2023-05-14,SUP-005,EpsilonTech Sp. z o.o.,1,PL,EXW,Packaging,Prague,4,1,4,3,12,6,False,False,False
+ORD-10785,2023-12-15,SUP-005,EpsilonTech Sp. z o.o.,1,PL,FCA,Packaging,Berlin,7,2,2,2,13,8,False,True,False
+ORD-10786,2023-09-05,SUP-005,EpsilonTech Sp. z o.o.,1,PL,FCA,Consumables,Budapest,6,3,2,1,12,6,False,False,False
+ORD-10787,2023-10-23,SUP-003,GammaParts S.A.,2,ES,DDP,Packaging,Prague,19,2,2,1,24,20,False,False,False
+ORD-10788,2023-08-17,SUP-001,AlphaComponents GmbH,1,DE,DAP,Mechanical,Berlin,14,2,2,2,20,13,False,False,False
+ORD-10789,2023-07-25,SUP-002,BetaManufacturing Ltd,1,PL,DAP,Consumables,Budapest,10,2,3,2,17,9,False,False,False
+ORD-10790,2023-11-22,SUP-002,BetaManufacturing Ltd,1,PL,DDP,Raw Materials,Warsaw,8,2,0,2,12,11,False,True,False
+ORD-10791,2023-08-11,SUP-004,DeltaSupply Co.,2,CN,DDP,Consumables,Vienna,21,3,2,1,27,40,True,False,False
+ORD-10792,2023-11-08,SUP-003,GammaParts S.A.,2,ES,FCA,Electronics,Prague,19,1,4,0,24,25,True,True,False
+ORD-10793,2023-05-27,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DAP,Consumables,Budapest,7,2,1,1,11,6,False,False,False
+ORD-10794,2023-08-13,SUP-002,BetaManufacturing Ltd,1,PL,EXW,Raw Materials,Budapest,11,1,1,2,15,9,False,False,False
+ORD-10795,2023-11-03,SUP-002,BetaManufacturing Ltd,1,PL,DDP,Electronics,Berlin,10,1,3,1,15,11,False,True,False
+ORD-10796,2023-05-03,SUP-001,AlphaComponents GmbH,1,DE,DAP,Packaging,Berlin,15,2,3,2,22,13,False,False,False
+ORD-10797,2023-06-30,SUP-003,GammaParts S.A.,2,ES,DDP,Raw Materials,Prague,25,1,1,2,29,20,False,False,False
+ORD-10798,2023-12-27,SUP-005,EpsilonTech Sp. z o.o.,1,PL,EXW,Electronics,Warsaw,10,1,2,2,15,8,False,True,False
+ORD-10799,2023-06-28,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DDP,Consumables,Vienna,5,1,4,3,13,6,False,False,False
+ORD-10800,2023-08-21,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DAP,Mechanical,Budapest,6,1,1,2,10,6,False,False,False
+ORD-10801,2023-07-28,SUP-003,GammaParts S.A.,2,ES,DAP,Mechanical,Budapest,22,2,2,1,27,20,False,False,False
+ORD-10802,2023-06-24,SUP-005,EpsilonTech Sp. z o.o.,1,PL,EXW,Packaging,Budapest,4,2,3,0,9,6,False,False,False
+ORD-10803,2023-05-09,SUP-005,EpsilonTech Sp. z o.o.,1,PL,FCA,Consumables,Prague,8,2,4,1,15,6,False,False,False
+ORD-10804,2023-08-23,SUP-002,BetaManufacturing Ltd,1,PL,DAP,Packaging,Budapest,5,1,3,3,12,9,False,False,False
+ORD-10805,2023-05-13,SUP-004,DeltaSupply Co.,2,CN,DDP,Electronics,Berlin,41,1,1,2,45,40,False,False,False
+ORD-10806,2023-06-30,SUP-003,GammaParts S.A.,2,ES,EXW,Raw Materials,Warsaw,13,3,2,3,21,20,False,False,False
+ORD-10807,2023-02-17,SUP-002,BetaManufacturing Ltd,1,PL,DAP,Packaging,Vienna,9,1,2,1,13,9,False,False,False
+ORD-10808,2023-09-01,SUP-005,EpsilonTech Sp. z o.o.,1,PL,EXW,Mechanical,Berlin,6,2,2,1,11,6,False,False,False
+ORD-10809,2023-09-13,SUP-002,BetaManufacturing Ltd,1,PL,DDP,Mechanical,Berlin,8,0,3,1,12,9,False,False,False
+ORD-10810,2023-04-28,SUP-003,GammaParts S.A.,2,ES,EXW,Mechanical,Berlin,12,0,1,1,14,20,True,False,False
+ORD-10811,2023-03-03,SUP-002,BetaManufacturing Ltd,1,PL,DAP,Electronics,Prague,9,3,3,2,17,9,False,False,True
+ORD-10812,2023-09-04,SUP-005,EpsilonTech Sp. z o.o.,1,PL,FCA,Electronics,Vienna,9,1,1,3,14,6,False,False,False
+ORD-10813,2023-09-09,SUP-005,EpsilonTech Sp. z o.o.,1,PL,EXW,Packaging,Budapest,4,1,1,1,7,6,False,False,False
+ORD-10814,2023-10-23,SUP-004,DeltaSupply Co.,2,CN,FCA,Mechanical,Budapest,27,2,3,1,33,40,True,False,False
+ORD-10815,2023-01-17,SUP-004,DeltaSupply Co.,2,CN,DDP,Consumables,Prague,52,2,1,2,57,50,False,True,False
+ORD-10816,2023-12-24,SUP-004,DeltaSupply Co.,2,CN,DAP,Electronics,Vienna,45,3,3,1,52,50,False,True,False
+ORD-10817,2023-07-14,SUP-001,AlphaComponents GmbH,1,DE,EXW,Mechanical,Vienna,11,2,2,1,16,13,False,False,False
+ORD-10818,2023-04-06,SUP-005,EpsilonTech Sp. z o.o.,1,PL,EXW,Packaging,Berlin,5,1,2,2,10,6,False,False,False
+ORD-10819,2023-06-25,SUP-004,DeltaSupply Co.,2,CN,FCA,Consumables,Prague,45,2,2,1,50,40,False,False,False
+ORD-10820,2023-12-25,SUP-002,BetaManufacturing Ltd,1,PL,FCA,Raw Materials,Vienna,12,2,2,2,18,11,False,True,False
+ORD-10821,2023-04-03,SUP-003,GammaParts S.A.,2,ES,DDP,Raw Materials,Budapest,20,1,2,1,24,20,False,False,False
+ORD-10822,2023-05-01,SUP-001,AlphaComponents GmbH,1,DE,DDP,Packaging,Prague,19,2,3,2,26,13,False,False,False
+ORD-10823,2023-08-31,SUP-002,BetaManufacturing Ltd,1,PL,FCA,Mechanical,Berlin,10,1,2,2,15,9,False,False,False
+ORD-10824,2023-11-19,SUP-004,DeltaSupply Co.,2,CN,FCA,Mechanical,Vienna,42,1,1,3,47,50,True,True,False
+ORD-10825,2023-10-15,SUP-003,GammaParts S.A.,2,ES,FCA,Packaging,Warsaw,34,1,1,1,37,20,False,False,True
+ORD-10826,2023-01-31,SUP-001,AlphaComponents GmbH,1,DE,FCA,Mechanical,Vienna,13,1,3,2,19,17,False,True,False
+ORD-10827,2023-06-21,SUP-001,AlphaComponents GmbH,1,DE,EXW,Raw Materials,Vienna,6,2,3,2,13,13,True,False,False
+ORD-10828,2023-07-30,SUP-003,GammaParts S.A.,2,ES,DDP,Electronics,Budapest,19,2,3,2,26,20,False,False,False
+ORD-10829,2023-11-29,SUP-005,EpsilonTech Sp. z o.o.,1,PL,EXW,Consumables,Berlin,8,1,5,2,16,8,False,True,False
+ORD-10830,2023-12-11,SUP-003,GammaParts S.A.,2,ES,DAP,Packaging,Prague,25,0,1,2,28,25,False,True,False
+ORD-10831,2023-05-27,SUP-004,DeltaSupply Co.,2,CN,DDP,Consumables,Berlin,36,1,3,3,43,40,False,False,False
+ORD-10832,2023-11-20,SUP-003,GammaParts S.A.,2,ES,DAP,Raw Materials,Prague,25,1,2,1,29,25,False,True,False
+ORD-10833,2023-06-25,SUP-001,AlphaComponents GmbH,1,DE,EXW,Mechanical,Vienna,10,1,2,1,14,13,False,False,False
+ORD-10834,2023-11-27,SUP-003,GammaParts S.A.,2,ES,EXW,Consumables,Prague,21,1,0,3,25,25,True,True,False
+ORD-10835,2023-08-19,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DAP,Consumables,Berlin,7,1,3,1,12,6,False,False,False
+ORD-10836,2023-12-05,SUP-002,BetaManufacturing Ltd,1,PL,DDP,Mechanical,Warsaw,13,3,3,2,21,11,False,True,False
+ORD-10837,2023-02-22,SUP-002,BetaManufacturing Ltd,1,PL,DAP,Raw Materials,Prague,8,0,2,2,12,9,False,False,False
+ORD-10838,2023-09-26,SUP-001,AlphaComponents GmbH,1,DE,DAP,Raw Materials,Warsaw,10,1,2,1,14,13,False,False,False
+ORD-10839,2023-03-21,SUP-003,GammaParts S.A.,2,ES,EXW,Consumables,Prague,18,1,2,1,22,20,False,False,False
+ORD-10840,2023-05-26,SUP-002,BetaManufacturing Ltd,1,PL,DDP,Mechanical,Berlin,9,0,4,2,15,9,False,False,False
+ORD-10841,2023-01-15,SUP-005,EpsilonTech Sp. z o.o.,1,PL,EXW,Mechanical,Vienna,7,0,2,1,10,8,False,True,False
+ORD-10842,2023-10-04,SUP-004,DeltaSupply Co.,2,CN,FCA,Raw Materials,Budapest,27,1,3,2,33,40,True,False,True
+ORD-10843,2023-04-01,SUP-002,BetaManufacturing Ltd,1,PL,FCA,Consumables,Prague,6,2,1,1,10,9,False,False,False
+ORD-10844,2023-06-08,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DDP,Consumables,Prague,6,2,1,3,12,6,False,False,False
+ORD-10845,2023-06-07,SUP-001,AlphaComponents GmbH,1,DE,DDP,Raw Materials,Vienna,9,0,3,1,13,13,True,False,False
+ORD-10846,2023-01-01,SUP-003,GammaParts S.A.,2,ES,EXW,Electronics,Berlin,20,2,1,0,23,25,True,True,False
+ORD-10847,2023-10-01,SUP-003,GammaParts S.A.,2,ES,FCA,Raw Materials,Prague,15,2,2,3,22,20,False,False,False
+ORD-10848,2023-08-09,SUP-003,GammaParts S.A.,2,ES,DDP,Electronics,Budapest,34,2,2,2,40,20,False,False,True
+ORD-10849,2023-07-11,SUP-001,AlphaComponents GmbH,1,DE,FCA,Consumables,Budapest,15,0,3,0,18,13,False,False,False
+ORD-10850,2023-03-25,SUP-004,DeltaSupply Co.,2,CN,FCA,Mechanical,Prague,27,3,4,1,35,40,True,False,True
+ORD-10851,2023-02-10,SUP-002,BetaManufacturing Ltd,1,PL,EXW,Packaging,Berlin,2,1,4,0,7,9,True,False,False
+ORD-10852,2023-05-18,SUP-003,GammaParts S.A.,2,ES,DDP,Consumables,Warsaw,12,2,5,1,20,20,True,False,False
+ORD-10853,2023-02-26,SUP-002,BetaManufacturing Ltd,1,PL,FCA,Packaging,Budapest,5,2,4,1,12,9,False,False,False
+ORD-10854,2023-09-09,SUP-003,GammaParts S.A.,2,ES,DDP,Consumables,Warsaw,10,2,3,3,18,20,True,False,False
+ORD-10855,2023-01-12,SUP-001,AlphaComponents GmbH,1,DE,EXW,Consumables,Warsaw,16,2,2,3,23,17,False,True,False
+ORD-10856,2023-08-13,SUP-003,GammaParts S.A.,2,ES,DAP,Mechanical,Berlin,16,1,4,0,21,20,False,False,False
+ORD-10857,2023-09-10,SUP-002,BetaManufacturing Ltd,1,PL,EXW,Electronics,Prague,4,2,2,1,9,9,True,False,False
+ORD-10858,2023-08-26,SUP-004,DeltaSupply Co.,2,CN,EXW,Packaging,Warsaw,43,1,3,1,48,40,False,False,False
+ORD-10859,2023-01-29,SUP-001,AlphaComponents GmbH,1,DE,DAP,Mechanical,Prague,12,1,3,3,19,17,False,True,False
+ORD-10860,2023-04-03,SUP-005,EpsilonTech Sp. z o.o.,1,PL,FCA,Raw Materials,Vienna,6,0,2,2,10,6,False,False,False
+ORD-10861,2023-05-08,SUP-001,AlphaComponents GmbH,1,DE,DDP,Electronics,Prague,14,2,4,2,22,13,False,False,False
+ORD-10862,2023-08-24,SUP-001,AlphaComponents GmbH,1,DE,DDP,Mechanical,Warsaw,16,1,3,2,22,13,False,False,False
+ORD-10863,2023-12-15,SUP-004,DeltaSupply Co.,2,CN,DDP,Raw Materials,Vienna,41,1,2,1,45,50,True,True,True
+ORD-10864,2023-09-24,SUP-001,AlphaComponents GmbH,1,DE,EXW,Consumables,Prague,18,3,4,1,26,13,False,False,False
+ORD-10865,2023-01-27,SUP-002,BetaManufacturing Ltd,1,PL,DAP,Packaging,Berlin,10,0,2,1,13,11,False,True,False
+ORD-10866,2023-06-16,SUP-002,BetaManufacturing Ltd,1,PL,DAP,Raw Materials,Vienna,10,1,4,2,17,9,False,False,False
+ORD-10867,2023-01-05,SUP-004,DeltaSupply Co.,2,CN,FCA,Mechanical,Budapest,78,0,3,2,83,50,False,True,True
+ORD-10868,2023-07-10,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DDP,Mechanical,Berlin,6,1,2,2,11,6,False,False,False
+ORD-10869,2023-12-18,SUP-004,DeltaSupply Co.,2,CN,DAP,Electronics,Warsaw,39,1,3,2,45,50,True,True,False
+ORD-10870,2023-12-26,SUP-003,GammaParts S.A.,2,ES,DDP,Mechanical,Warsaw,17,2,3,2,24,25,True,True,False
+ORD-10871,2023-06-12,SUP-004,DeltaSupply Co.,2,CN,FCA,Mechanical,Vienna,30,0,3,2,35,40,True,False,True
+ORD-10872,2023-12-19,SUP-002,BetaManufacturing Ltd,1,PL,EXW,Electronics,Berlin,9,2,3,2,16,11,False,True,False
+ORD-10873,2023-12-28,SUP-001,AlphaComponents GmbH,1,DE,FCA,Raw Materials,Vienna,12,1,4,2,19,17,False,True,False
+ORD-10874,2023-04-06,SUP-002,BetaManufacturing Ltd,1,PL,FCA,Consumables,Vienna,5,2,1,2,10,9,False,False,False
+ORD-10875,2023-10-11,SUP-003,GammaParts S.A.,2,ES,DDP,Consumables,Budapest,26,1,2,2,31,20,False,False,False
+ORD-10876,2023-05-15,SUP-004,DeltaSupply Co.,2,CN,DAP,Packaging,Prague,21,1,3,1,26,40,True,False,False
+ORD-10877,2023-04-05,SUP-005,EpsilonTech Sp. z o.o.,1,PL,EXW,Raw Materials,Budapest,5,2,3,2,12,6,False,False,False
+ORD-10878,2023-06-14,SUP-005,EpsilonTech Sp. z o.o.,1,PL,FCA,Mechanical,Budapest,5,2,2,2,11,6,False,False,False
+ORD-10879,2023-12-16,SUP-002,BetaManufacturing Ltd,1,PL,DDP,Consumables,Budapest,9,1,2,1,13,11,False,True,False
+ORD-10880,2023-06-15,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DAP,Packaging,Vienna,4,1,3,2,10,6,False,False,False
+ORD-10881,2023-12-04,SUP-001,AlphaComponents GmbH,1,DE,DDP,Consumables,Berlin,17,1,3,2,23,17,False,True,False
+ORD-10882,2023-02-24,SUP-001,AlphaComponents GmbH,1,DE,DAP,Mechanical,Warsaw,13,1,3,2,19,13,False,False,False
+ORD-10883,2023-12-03,SUP-005,EpsilonTech Sp. z o.o.,1,PL,EXW,Raw Materials,Budapest,7,0,3,3,13,8,False,True,False
+ORD-10884,2023-04-24,SUP-001,AlphaComponents GmbH,1,DE,DAP,Packaging,Warsaw,10,1,3,2,16,13,False,False,False
+ORD-10885,2023-02-10,SUP-002,BetaManufacturing Ltd,1,PL,EXW,Raw Materials,Warsaw,10,0,3,2,15,9,False,False,False
+ORD-10886,2023-07-08,SUP-005,EpsilonTech Sp. z o.o.,1,PL,EXW,Raw Materials,Warsaw,5,2,4,2,13,6,False,False,False
+ORD-10887,2023-02-06,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DDP,Electronics,Warsaw,4,2,2,2,10,6,False,False,False
+ORD-10888,2023-02-21,SUP-005,EpsilonTech Sp. z o.o.,1,PL,FCA,Electronics,Budapest,6,1,4,1,12,6,False,False,False
+ORD-10889,2023-09-27,SUP-002,BetaManufacturing Ltd,1,PL,DDP,Mechanical,Budapest,5,1,3,2,11,9,False,False,False
+ORD-10890,2023-08-01,SUP-005,EpsilonTech Sp. z o.o.,1,PL,EXW,Consumables,Budapest,6,1,5,2,14,6,False,False,False
+ORD-10891,2023-02-23,SUP-004,DeltaSupply Co.,2,CN,FCA,Raw Materials,Berlin,46,1,3,2,52,40,False,False,False
+ORD-10892,2023-12-03,SUP-005,EpsilonTech Sp. z o.o.,1,PL,FCA,Packaging,Budapest,9,2,3,1,15,8,False,True,False
+ORD-10893,2023-10-09,SUP-003,GammaParts S.A.,2,ES,EXW,Packaging,Vienna,18,2,3,2,25,20,False,False,True
+ORD-10894,2023-06-15,SUP-004,DeltaSupply Co.,2,CN,DDP,Raw Materials,Budapest,22,2,3,1,28,40,True,False,False
+ORD-10895,2023-05-11,SUP-004,DeltaSupply Co.,2,CN,FCA,Consumables,Prague,26,1,3,1,31,40,True,False,False
+ORD-10896,2023-01-18,SUP-004,DeltaSupply Co.,2,CN,DAP,Electronics,Budapest,49,2,3,0,54,50,False,True,True
+ORD-10897,2023-06-04,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DDP,Mechanical,Berlin,7,1,6,3,17,6,False,False,False
+ORD-10898,2023-12-20,SUP-003,GammaParts S.A.,2,ES,DDP,Electronics,Budapest,28,1,1,3,33,25,False,True,True
+ORD-10899,2023-08-24,SUP-001,AlphaComponents GmbH,1,DE,EXW,Electronics,Berlin,16,1,3,1,21,13,False,False,False
+ORD-10900,2023-05-08,SUP-003,GammaParts S.A.,2,ES,DAP,Consumables,Vienna,13,3,1,1,18,20,True,False,False
+ORD-10901,2023-10-19,SUP-005,EpsilonTech Sp. z o.o.,1,PL,EXW,Raw Materials,Warsaw,6,3,3,0,12,6,False,False,False
+ORD-10902,2023-09-07,SUP-004,DeltaSupply Co.,2,CN,DAP,Mechanical,Budapest,69,2,2,1,74,40,False,False,True
+ORD-10903,2023-01-20,SUP-005,EpsilonTech Sp. z o.o.,1,PL,FCA,Packaging,Budapest,6,0,2,2,10,8,False,True,False
+ORD-10904,2023-06-21,SUP-001,AlphaComponents GmbH,1,DE,FCA,Electronics,Prague,12,2,2,1,17,13,False,False,False
+ORD-10905,2023-12-01,SUP-001,AlphaComponents GmbH,1,DE,FCA,Mechanical,Warsaw,8,2,4,0,14,17,True,True,False
+ORD-10906,2023-09-26,SUP-001,AlphaComponents GmbH,1,DE,DDP,Packaging,Budapest,10,2,4,1,17,13,False,False,False
+ORD-10907,2023-12-24,SUP-003,GammaParts S.A.,2,ES,FCA,Consumables,Warsaw,19,0,3,3,25,25,True,True,False
+ORD-10908,2023-10-22,SUP-004,DeltaSupply Co.,2,CN,FCA,Consumables,Berlin,37,1,3,1,42,40,False,False,False
+ORD-10909,2023-03-17,SUP-003,GammaParts S.A.,2,ES,FCA,Raw Materials,Warsaw,14,2,3,2,21,20,False,False,False
+ORD-10910,2023-10-08,SUP-005,EpsilonTech Sp. z o.o.,1,PL,FCA,Electronics,Warsaw,4,3,3,1,11,6,False,False,False
+ORD-10911,2023-12-24,SUP-005,EpsilonTech Sp. z o.o.,1,PL,FCA,Raw Materials,Berlin,9,1,2,1,13,8,False,True,False
+ORD-10912,2023-09-07,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DDP,Mechanical,Budapest,3,2,1,1,7,6,False,False,False
+ORD-10913,2023-09-26,SUP-005,EpsilonTech Sp. z o.o.,1,PL,EXW,Consumables,Warsaw,2,1,2,1,6,6,True,False,False
+ORD-10914,2023-12-17,SUP-004,DeltaSupply Co.,2,CN,DAP,Packaging,Warsaw,36,1,2,2,41,50,True,True,True
+ORD-10915,2023-07-07,SUP-004,DeltaSupply Co.,2,CN,EXW,Raw Materials,Vienna,27,2,3,1,33,40,True,False,False
+ORD-10916,2023-06-06,SUP-005,EpsilonTech Sp. z o.o.,1,PL,FCA,Electronics,Vienna,4,2,2,2,10,6,False,False,False
+ORD-10917,2023-08-14,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DDP,Mechanical,Berlin,8,2,2,1,13,6,False,False,False
+ORD-10918,2023-02-13,SUP-003,GammaParts S.A.,2,ES,DDP,Mechanical,Warsaw,14,0,3,0,17,20,True,False,False
+ORD-10919,2023-05-28,SUP-005,EpsilonTech Sp. z o.o.,1,PL,EXW,Mechanical,Warsaw,6,1,2,1,10,6,False,False,False
+ORD-10920,2023-01-12,SUP-004,DeltaSupply Co.,2,CN,DDP,Raw Materials,Budapest,56,2,3,2,63,50,False,True,False
+ORD-10921,2023-09-25,SUP-002,BetaManufacturing Ltd,1,PL,FCA,Consumables,Budapest,8,1,2,1,12,9,False,False,False
+ORD-10922,2023-12-22,SUP-005,EpsilonTech Sp. z o.o.,1,PL,FCA,Mechanical,Warsaw,6,1,2,2,11,8,False,True,False
+ORD-10923,2023-01-23,SUP-005,EpsilonTech Sp. z o.o.,1,PL,EXW,Consumables,Warsaw,8,1,3,1,13,8,False,True,False
+ORD-10924,2023-05-19,SUP-002,BetaManufacturing Ltd,1,PL,DAP,Consumables,Warsaw,10,1,4,0,15,9,False,False,False
+ORD-10925,2023-12-06,SUP-004,DeltaSupply Co.,2,CN,DAP,Packaging,Vienna,78,1,4,2,85,50,False,True,True
+ORD-10926,2023-11-29,SUP-001,AlphaComponents GmbH,1,DE,DAP,Packaging,Prague,14,1,4,1,20,17,False,True,False
+ORD-10927,2023-11-02,SUP-003,GammaParts S.A.,2,ES,DDP,Raw Materials,Berlin,18,1,4,2,25,25,True,True,False
+ORD-10928,2023-10-15,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DAP,Raw Materials,Warsaw,4,1,2,1,8,6,False,False,False
+ORD-10929,2023-06-06,SUP-002,BetaManufacturing Ltd,1,PL,DDP,Consumables,Prague,9,0,4,2,15,9,False,False,False
+ORD-10930,2023-12-17,SUP-001,AlphaComponents GmbH,1,DE,DDP,Packaging,Vienna,18,1,2,0,21,17,False,True,False
+ORD-10931,2023-02-01,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DAP,Packaging,Prague,5,2,4,1,12,6,False,False,False
+ORD-10932,2023-04-26,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DDP,Packaging,Prague,5,1,1,2,9,6,False,False,False
+ORD-10933,2023-09-24,SUP-001,AlphaComponents GmbH,1,DE,DDP,Raw Materials,Budapest,9,1,2,1,13,13,True,False,True
+ORD-10934,2023-10-21,SUP-004,DeltaSupply Co.,2,CN,EXW,Mechanical,Vienna,25,1,3,1,30,40,True,False,False
+ORD-10935,2023-03-09,SUP-004,DeltaSupply Co.,2,CN,DDP,Consumables,Berlin,40,1,4,2,47,40,False,False,False
+ORD-10936,2023-12-19,SUP-002,BetaManufacturing Ltd,1,PL,DDP,Packaging,Budapest,13,3,2,1,19,11,False,True,False
+ORD-10937,2023-12-02,SUP-004,DeltaSupply Co.,2,CN,EXW,Mechanical,Berlin,47,2,2,2,53,50,False,True,True
+ORD-10938,2023-09-30,SUP-001,AlphaComponents GmbH,1,DE,DDP,Consumables,Warsaw,14,2,2,0,18,13,False,False,True
+ORD-10939,2023-01-16,SUP-003,GammaParts S.A.,2,ES,FCA,Mechanical,Prague,43,1,1,1,46,25,False,True,True
+ORD-10940,2023-11-23,SUP-003,GammaParts S.A.,2,ES,DDP,Raw Materials,Vienna,26,2,3,1,32,25,False,True,True
+ORD-10941,2023-03-09,SUP-002,BetaManufacturing Ltd,1,PL,EXW,Electronics,Budapest,11,2,2,2,17,9,False,False,False
+ORD-10942,2023-11-10,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DDP,Consumables,Berlin,9,1,4,1,15,8,False,True,False
+ORD-10943,2023-02-10,SUP-001,AlphaComponents GmbH,1,DE,DDP,Packaging,Prague,12,2,3,2,19,13,False,False,False
+ORD-10944,2023-08-29,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DDP,Consumables,Vienna,5,2,2,1,10,6,False,False,False
+ORD-10945,2023-08-31,SUP-004,DeltaSupply Co.,2,CN,DDP,Raw Materials,Berlin,30,3,2,2,37,40,True,False,False
+ORD-10946,2023-01-08,SUP-001,AlphaComponents GmbH,1,DE,DDP,Raw Materials,Prague,17,2,1,2,22,17,False,True,True
+ORD-10947,2023-02-03,SUP-002,BetaManufacturing Ltd,1,PL,FCA,Mechanical,Prague,10,1,1,1,13,9,False,False,False
+ORD-10948,2023-05-07,SUP-003,GammaParts S.A.,2,ES,FCA,Raw Materials,Warsaw,17,2,3,1,23,20,False,False,False
+ORD-10949,2023-11-10,SUP-003,GammaParts S.A.,2,ES,DAP,Raw Materials,Budapest,32,2,1,1,36,25,False,True,True
+ORD-10950,2023-08-20,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DDP,Electronics,Warsaw,7,1,3,2,13,6,False,False,False
+ORD-10951,2023-07-22,SUP-005,EpsilonTech Sp. z o.o.,1,PL,FCA,Consumables,Warsaw,8,1,3,2,14,6,False,False,True
+ORD-10952,2023-04-08,SUP-005,EpsilonTech Sp. z o.o.,1,PL,EXW,Electronics,Prague,6,2,4,1,13,6,False,False,False
+ORD-10953,2023-03-27,SUP-003,GammaParts S.A.,2,ES,DAP,Raw Materials,Budapest,16,1,3,2,22,20,False,False,False
+ORD-10954,2023-08-26,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DAP,Mechanical,Prague,5,0,2,2,9,6,False,False,False
+ORD-10955,2023-04-03,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DDP,Electronics,Budapest,6,2,2,1,11,6,False,False,False
+ORD-10956,2023-06-15,SUP-004,DeltaSupply Co.,2,CN,FCA,Raw Materials,Berlin,39,1,5,2,47,40,False,False,False
+ORD-10957,2023-08-21,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DDP,Mechanical,Vienna,5,1,2,1,9,6,False,False,False
+ORD-10958,2023-02-28,SUP-001,AlphaComponents GmbH,1,DE,DAP,Electronics,Vienna,15,2,2,3,22,13,False,False,False
+ORD-10959,2023-09-19,SUP-005,EpsilonTech Sp. z o.o.,1,PL,FCA,Raw Materials,Berlin,6,2,2,2,12,6,False,False,False
+ORD-10960,2023-01-23,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DDP,Raw Materials,Vienna,7,0,5,2,14,8,False,True,False
+ORD-10961,2023-04-02,SUP-002,BetaManufacturing Ltd,1,PL,FCA,Mechanical,Warsaw,7,1,3,2,13,9,False,False,False
+ORD-10962,2023-08-17,SUP-003,GammaParts S.A.,2,ES,DAP,Packaging,Berlin,19,2,3,3,27,20,False,False,False
+ORD-10963,2023-01-02,SUP-002,BetaManufacturing Ltd,1,PL,DAP,Mechanical,Vienna,11,1,4,3,19,11,False,True,False
+ORD-10964,2023-09-13,SUP-004,DeltaSupply Co.,2,CN,FCA,Raw Materials,Warsaw,62,1,3,0,66,40,False,False,False
+ORD-10965,2023-10-29,SUP-002,BetaManufacturing Ltd,1,PL,FCA,Mechanical,Prague,9,1,4,1,15,9,False,False,False
+ORD-10966,2023-11-04,SUP-004,DeltaSupply Co.,2,CN,EXW,Electronics,Berlin,28,1,1,2,32,50,True,True,False
+ORD-10967,2023-04-17,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DAP,Consumables,Berlin,2,2,0,1,5,6,True,False,False
+ORD-10968,2023-03-16,SUP-003,GammaParts S.A.,2,ES,EXW,Electronics,Budapest,29,2,5,2,38,20,False,False,True
+ORD-10969,2023-01-26,SUP-003,GammaParts S.A.,2,ES,DDP,Electronics,Berlin,22,0,2,1,25,25,True,True,False
+ORD-10970,2023-12-05,SUP-003,GammaParts S.A.,2,ES,DDP,Consumables,Budapest,19,1,4,2,26,25,False,True,False
+ORD-10971,2023-07-04,SUP-004,DeltaSupply Co.,2,CN,EXW,Consumables,Warsaw,37,1,2,1,41,40,False,False,True
+ORD-10972,2023-07-14,SUP-003,GammaParts S.A.,2,ES,DAP,Packaging,Prague,18,2,2,1,23,20,False,False,True
+ORD-10973,2023-03-10,SUP-003,GammaParts S.A.,2,ES,EXW,Raw Materials,Vienna,25,3,1,1,30,20,False,False,False
+ORD-10974,2023-09-26,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DAP,Raw Materials,Berlin,5,1,3,1,10,6,False,False,False
+ORD-10975,2023-11-19,SUP-001,AlphaComponents GmbH,1,DE,FCA,Consumables,Warsaw,15,2,1,2,20,17,False,True,False
+ORD-10976,2023-08-07,SUP-005,EpsilonTech Sp. z o.o.,1,PL,EXW,Packaging,Vienna,4,3,4,1,12,6,False,False,False
+ORD-10977,2023-11-16,SUP-005,EpsilonTech Sp. z o.o.,1,PL,FCA,Consumables,Berlin,6,1,3,1,11,8,False,True,False
+ORD-10978,2023-09-10,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DDP,Raw Materials,Budapest,7,3,2,1,13,6,False,False,False
+ORD-10979,2023-01-01,SUP-003,GammaParts S.A.,2,ES,DAP,Mechanical,Prague,23,2,2,2,29,25,False,True,False
+ORD-10980,2023-08-01,SUP-002,BetaManufacturing Ltd,1,PL,EXW,Consumables,Vienna,10,0,3,1,14,9,False,False,False
+ORD-10981,2023-01-06,SUP-005,EpsilonTech Sp. z o.o.,1,PL,EXW,Mechanical,Vienna,7,2,3,1,13,8,False,True,False
+ORD-10982,2023-06-03,SUP-001,AlphaComponents GmbH,1,DE,DAP,Packaging,Vienna,10,3,3,2,18,13,False,False,False
+ORD-10983,2023-06-24,SUP-001,AlphaComponents GmbH,1,DE,DAP,Packaging,Budapest,12,2,2,1,17,13,False,False,False
+ORD-10984,2023-06-19,SUP-002,BetaManufacturing Ltd,1,PL,FCA,Mechanical,Prague,9,2,2,1,14,9,False,False,False
+ORD-10985,2023-09-04,SUP-001,AlphaComponents GmbH,1,DE,EXW,Mechanical,Prague,11,3,3,1,18,13,False,False,False
+ORD-10986,2023-01-29,SUP-004,DeltaSupply Co.,2,CN,EXW,Raw Materials,Vienna,50,1,2,1,54,50,False,True,True
+ORD-10987,2023-01-10,SUP-005,EpsilonTech Sp. z o.o.,1,PL,EXW,Consumables,Vienna,8,1,4,0,13,8,False,True,False
+ORD-10988,2023-05-24,SUP-001,AlphaComponents GmbH,1,DE,FCA,Mechanical,Vienna,15,1,3,2,21,13,False,False,False
+ORD-10989,2023-10-20,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DAP,Mechanical,Berlin,7,1,1,2,11,6,False,False,False
+ORD-10990,2023-12-30,SUP-003,GammaParts S.A.,2,ES,DAP,Packaging,Prague,21,2,4,1,28,25,False,True,False
+ORD-10991,2023-07-10,SUP-004,DeltaSupply Co.,2,CN,DDP,Mechanical,Vienna,40,1,2,2,45,40,False,False,False
+ORD-10992,2023-03-31,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DDP,Packaging,Warsaw,3,1,4,2,10,6,False,False,False
+ORD-10993,2023-09-17,SUP-001,AlphaComponents GmbH,1,DE,DDP,Raw Materials,Prague,11,2,2,2,17,13,False,False,False
+ORD-10994,2023-09-05,SUP-002,BetaManufacturing Ltd,1,PL,EXW,Packaging,Budapest,7,2,4,1,14,9,False,False,False
+ORD-10995,2023-02-20,SUP-003,GammaParts S.A.,2,ES,DDP,Mechanical,Budapest,29,0,2,2,33,20,False,False,True
+ORD-10996,2023-08-24,SUP-002,BetaManufacturing Ltd,1,PL,DAP,Electronics,Budapest,7,1,1,1,10,9,False,False,False
+ORD-10997,2023-01-23,SUP-001,AlphaComponents GmbH,1,DE,DAP,Packaging,Budapest,11,0,3,1,15,17,True,True,False
+ORD-10998,2023-01-24,SUP-003,GammaParts S.A.,2,ES,DAP,Raw Materials,Vienna,30,2,4,1,37,25,False,True,False
+ORD-10999,2023-11-24,SUP-005,EpsilonTech Sp. z o.o.,1,PL,DDP,Packaging,Vienna,7,0,2,2,11,8,False,True,False
